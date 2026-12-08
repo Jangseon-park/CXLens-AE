@@ -1,0 +1,192 @@
+component_templates:
+  ddr_memory_info: &ddr_memory_info
+    # Topology
+    addr_map_seq: "ch_rank_row_bank_col_bankgroup"
+    page_size_byte: 1024
+    dq_num_per_ch: 64
+    dq_num_per_pkg: 4
+    channel: 1
+    rank: 1
+    bank_group: 8
+    bank_num_per_group: 4
+    # DDR5 timing ns
+    Mbps: 6400
+    BL: 16
+    #Policy
+    self_refresh_enable: 0 # 0: disable, 1: enable
+    open_page_mode: 1 # 0: disable, 1: enable
+    bank_interleave: 0 # 0: disable, 1: enable
+    mem_mode: 0 # 0: DDR5 mode, 1: Emerging Memory mode
+    t_ras_enable: 1
+  host_trace_template: &host_trace_template
+    device_type: "host_trace_model"
+    operation_info:
+      freq: 5000000000
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 0
+      input_queue_size: 4
+      output_queue_size: 4
+      ports_num: 1
+      latency: 1
+      lane_width: 4
+      cxl_ctrl_config:
+        ctrl_type: "basic"
+        credit_config:
+          m2s_req: 8
+          m2s_rwd: 4
+          m2s_birsp: 4
+          s2m_ndr: 8
+          s2m_drs: 4
+          s2m_bisnp: 4
+    device_memory_info:
+      type: "none"
+      size: 0
+
+
+  rc_hub_template: &rc_hub_template
+    device_type: "root_complex_hub"
+    operation_info:
+      freq: 5000000000
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 6
+      input_queue_size: 4
+      output_queue_size: 4
+      ports_num: 5
+      latency: 1
+      lane_width: 16
+      cxl_ctrl_config:
+        ctrl_type: "basic"
+        credit_config:
+          m2s_req: 8
+          m2s_rwd: 4
+          m2s_birsp: 4
+          s2m_ndr: 8
+          s2m_drs: 4
+          s2m_bisnp: 4
+    device_memory_info:
+      type: "none"
+      size: 0
+
+
+  switch_template: &switch_template
+    device_type: "switch"
+    operation_info:
+      freq: 5000000000 # 1GHz
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 5
+      input_queue_size: 64
+      output_queue_size: 64
+      ports_num: 4
+      latency: 5
+      lane_width: 8
+    device_memory_info:
+      type: "none"
+      size: 0
+
+  type3_dram_endpoint_template: &type3_dram_endpoint_template
+    device_type: "cxl_type3_dram_device"
+    operation_info:
+      freq: 10000000000 # 5GHz
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 5
+      input_queue_size: 5
+      output_queue_size: 5
+      ports_num: 1
+      cxl_device_type: "type3"
+      latency: 10
+      lane_width: 8
+    device_memory_info:
+      type: "ddr5"
+      size: 4294967296 # 4GiB
+      input_queue_size: 5
+      output_queue_size: 5
+      <<: *ddr_memory_info
+
+  dimm_dram_endpoint_template: &dimm_dram_endpoint_template
+    device_type: "dimm_dram_device"
+    operation_info:
+      freq: 10000000000
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 0 # don't care
+      input_queue_size: 12 # minimun 4
+      output_queue_size: 12 # minimun 4
+      ports_num: 1
+      cxl_device_type: "none"
+      latency: 1 # ns
+      lane_width: 1 # don't care
+    device_memory_info:
+      type: "ddr5"
+      size: 4294967296 # 4GiB
+      input_queue_size: 5
+      output_queue_size: 5
+      <<: *ddr_memory_info
+      memory_info:
+        freq: 800000000000 # 5GHz
+        latency: 30
+        input_queue_size: 30 # for CXLMemXXX-inctrl-msgqueue
+        output_queue_size: 30 # for CXLMemXXX-outctrl-msgqueue
+      memory_ctrl_info:
+        freq: 800000000000 # 5GHz
+        latency: 1
+        queue_size: 5 # for CXLMemCtrl - msgqueue
+      memory_device_info:
+        freq: 800000000000 # 5GHz
+        latency: 1
+        msg_queue_size: 5 # for CXLMemDevice - msgqueue
+        cmd_queue_size: 10 # for CXLMemDevice - cmdqueue
+        pre_requisites_queue_size: 5 # for CXLMemDevice - pre_requisitesqueue
+        data_out_queue_size: 4 # for CXLMemDevice - data_outqueue
+      memory_buffer_info:
+        freq: 800000000000 # 5GHz
+        latency: 1
+        buffer_queue_size: 32 # credit budget of the DIMM buffer; 5 in input/config/config_test_dimm_ddr5_open_page.yaml (see ae/README.md, Fig. 5)
+        alt_buffer_queue_size: 5 # for CXLMemBuffer - alt_bufferqueue
+
+# ===================================================================
+# ===================================================================
+operation_info:
+  global_freq: 1000000000000 # 1THz
+
+topology:
+  instances:
+    - name: "Host_0"
+      template: "host_trace_template"
+
+    - name: "RC_0"
+      template: "rc_hub_template"
+
+    - name: "DIMM_DDR5_0"
+      template: "dimm_dram_endpoint_template"
+
+  links:
+    - ["Host_0", "RC_0"]
+    - ["RC_0", "DIMM_DDR5_0"]
+
+  memory_assign_info:
+    - [ "Host_0", "DIMM_DDR5_0", "Single", "0" ]
+
+# ===================================================================
+# ===================================================================
+dump:
+  stats_host_dump: "stats_host.txt"
+  stats_tiering_dump: "stats_tiering.txt"
+  stats_memory_dump: "stats_memory.txt"
+  stats_network_dump: "stats_network.txt"
+
+trace:
+  heart_beat_epoch: 1000
+  report_epoch: 100000
+
+# ===================================================================
+# ===================================================================
+mmu:
+  enabled: false                      # MMU disabled for FR-FCFS testing
+  page_size: 4096
+  page_table_levels: 2
+  storage_read_latency: 20000000
+  storage_write_latency: 200000000

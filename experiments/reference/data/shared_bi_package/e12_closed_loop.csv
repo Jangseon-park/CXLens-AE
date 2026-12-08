@@ -1,0 +1,7 @@
+workload,scheme,h0_completion_ms,vs_inv_pct
+ycsb_a,inv,17.220,0
+ycsb_a,data,18.192,+5.64
+ycsb_a,sel,17.203,-0.10
+kmeans,inv,29.156,0
+kmeans,data,28.888,-0.92
+kmeans,sel,28.888,-0.92

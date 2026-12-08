@@ -1,0 +1,318 @@
+# CXL-B behind a root complex, for CXLens inside gem5: the same device description as
+# simulator/input/config/validation/config_cxl_b_master.yaml with the trace-driven host replaced by a host bridge
+# (gem5 is the host). Used by scripts/fig1b_gem5.py.
+component_templates:
+  ddr_memory_info: &ddr_memory_info
+    addr_map_seq: "rank_row_bank_col_bankgroup_ch"
+    page_size_byte: 1024
+    dq_num_per_ch: 32
+    dq_num_per_pkg: 4
+    channel: 1
+    rank: 1
+    bank_group: 8
+    bank_num_per_group: 4
+    Mbps: 6800 
+    BL: 16
+    self_refresh_enable: 0
+    open_page_mode: 1
+    bank_interleave: 0
+    mem_mode: 0
+    t_ras_enable: 1
+    addr_map_discrete:
+      enabled: false
+      column_bits:     [7, 8, 9, 10, 11, 12, 13]
+      channel_bits:    [6]
+      bank_group_bits: [14, 15, 16]
+      bank_bits:       [17, 18]
+      row_bits:        [19, 20, 21, 22, 23, 24, 25, 26, 27]
+      rank_bits:       []
+      xor_hashing:
+        enabled: false
+
+  cache_memory_info: &cache_memory_info
+    ref_mem_size: 4294967296
+    l1_n_way: 4
+    l1_latency_ns: 1
+    l2_n_way: 8
+    l2_latency_ns: 4
+    llc_n_way: 16
+    llc_latency_ns: 16
+    
+  cxl_ctrl_config_template_default: &cxl_ctrl_config_template_default
+    ctrl_type: "cxl3.0"
+    link_layer_latency_ns: 0
+    transaction_layer_latency_ns: 0
+    credit_config:
+      m2s_req: 250
+      m2s_rwd: 250
+      m2s_birsp: 100
+      s2m_ndr: 250
+      s2m_drs: 250
+      s2m_bisnp: 100
+      restore_read: 8
+      restore_write: 3
+      restore_mixed: 0
+    packing_config:
+      threshold_ns: 30
+      fill_ratio: 1.0
+      rollover_enabled: true
+      channel_policy_type: "default"
+      queue_depth_latency_alpha_ns: 0
+      queue_depth_latency_beta: 0
+      queue_depth_latency_threshold: 0
+      write_queue_depth_latency_alpha_ns: 2.7
+      write_queue_depth_latency_beta: 2.0
+      write_queue_depth_latency_threshold: 0
+      write_latency_ratio: 5
+      write_latency_saturation_packing: 3.0
+      write_latency_saturation_queue: 0.1
+      
+  cxl_ctrl_config_template_rr_dp: &cxl_ctrl_config_template_rr_dp
+    ctrl_type: "cxl3.0"
+    link_layer_latency_ns: 0
+    transaction_layer_latency_ns: 0
+    credit_config:
+      m2s_req: 250
+      m2s_rwd: 250
+      m2s_birsp: 100
+      s2m_ndr: 250
+      s2m_drs: 250
+      s2m_bisnp: 100
+      restore_read: 8
+      restore_write: 3
+      restore_mixed: 0
+    packing_config:
+      threshold_ns: 30
+      fill_ratio: 1.0
+      rollover_enabled: true
+      channel_policy_type: "round_robin_dynamic_priority"
+      queue_depth_latency_alpha_ns: 0
+      queue_depth_latency_beta: 0
+      queue_depth_latency_threshold: 0
+      write_queue_depth_latency_alpha_ns: 2.7
+      write_queue_depth_latency_beta: 2.0
+      write_queue_depth_latency_threshold: 0
+      write_latency_ratio: 5
+      write_latency_saturation_packing: 3.0
+      write_latency_saturation_queue: 0.1
+
+  cxl_ctrl_config_template_rr: &cxl_ctrl_config_template_rr
+    ctrl_type: "cxl3.0"
+    link_layer_latency_ns: 0
+    transaction_layer_latency_ns: 0
+    credit_config:
+      m2s_req: 250
+      m2s_rwd: 250
+      m2s_birsp: 100
+      s2m_ndr: 250
+      s2m_drs: 250
+      s2m_bisnp: 100
+      restore_read: 8
+      restore_write: 3
+      restore_mixed: 0
+    packing_config:
+      threshold_ns: 30
+      fill_ratio: 1.0
+      rollover_enabled: true
+      channel_policy_type: "round_robin"
+      queue_depth_latency_alpha_ns: 0
+      queue_depth_latency_beta: 0
+      queue_depth_latency_threshold: 0
+      write_queue_depth_latency_alpha_ns: 2.7
+      write_queue_depth_latency_beta: 2.0
+      write_queue_depth_latency_threshold: 0
+      write_latency_ratio: 5
+      write_latency_saturation_packing: 3.0
+      write_latency_saturation_queue: 0.1
+
+  cxl_ctrl_config_template_cf: &cxl_ctrl_config_template_cf
+    ctrl_type: "cxl3.0"
+    link_layer_latency_ns: 0
+    transaction_layer_latency_ns: 0
+    credit_config:
+      m2s_req: 250
+      m2s_rwd: 250
+      m2s_birsp: 100
+      s2m_ndr: 250
+      s2m_drs: 250
+      s2m_bisnp: 100
+      restore_read: 8
+      restore_write: 3
+      restore_mixed: 0
+    packing_config:
+      threshold_ns: 30
+      fill_ratio: 1.0
+      rollover_enabled: true
+      channel_policy_type: "completion_first_adaptive"
+      queue_depth_latency_alpha_ns: 0
+      queue_depth_latency_beta: 0
+      queue_depth_latency_threshold: 0
+      write_queue_depth_latency_alpha_ns: 2.7
+      write_queue_depth_latency_beta: 2.0
+      write_queue_depth_latency_threshold: 0
+      write_latency_ratio: 5
+      write_latency_saturation_packing: 3.0
+      write_latency_saturation_queue: 0.1
+
+  host_trace_template: &host_trace_template
+    device_type: "host_trace_model"
+    operation_info:
+      freq: 15000000000
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 0
+      input_queue_size: 10
+      output_queue_size: 10
+      ports_num: 1
+      latency: 1
+      lane_width: 4
+      phy_latency_ns: 12.0
+    device_memory_info:
+      type: "none"
+      size: 0
+
+  host_bridge_template: &host_bridge_template
+    device_type: "host_bridge"
+    operation_info:
+      freq: 1000000000000
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 0
+      input_queue_size: 10
+      output_queue_size: 10
+      ports_num: 1
+      latency: 1
+      lane_width: 16
+    device_memory_info:
+      type: "none"
+      size: 0
+
+  rc_hub_template: &rc_hub_template
+    device_type: "root_complex_hub"
+    operation_info:
+      freq: 1000000000000
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 6
+      input_queue_size: 50
+      output_queue_size: 50
+      ports_num: 5
+      latency: 1
+      lane_width: 16
+      phy_latency_ns: 0
+      network_protocol: "cxl"
+      <<: *cxl_ctrl_config_template_default
+    device_memory_info:
+      type: "none"
+      size: 0
+
+  switch_template: &switch_template
+    device_type: "switch"
+    operation_info:
+      freq: 5000000000
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 6
+      input_queue_size: 64
+      output_queue_size: 64
+      ports_num: 4
+      latency: 5
+      lane_width: 8
+    device_memory_info:
+      type: "none"
+      size: 0
+
+  type3_dram_endpoint_template: &type3_dram_endpoint_template
+    device_type: "cxl_type3_dram_device"
+    operation_info:
+      freq: 1000000000000
+    network_info:
+      routing_types: [ "id_based" ]
+      pcie_gen: 5
+      input_queue_size: 60
+      output_queue_size: 60
+      ports_num: 1
+      cxl_device_type: "none"
+      latency: 1
+      lane_width: 8
+      host_num: 1
+      phy_latency_ns: 30
+      network_protocol: "cxl"
+      <<: *cxl_ctrl_config_template_default
+    device_memory_info:
+      type: "ddr5"
+      size: 4294967296
+      input_queue_size: 60
+      output_queue_size: 60
+      logical_block_size: 1048576
+      <<: *ddr_memory_info
+      memory_info:
+        freq: 30000000000
+        latency: 60
+        input_queue_size: 60
+        output_queue_size: 60
+      memory_ctrl_info:
+        freq: 30000000000
+        latency: 10
+        queue_size: 60
+      memory_device_info:
+        freq: 30000000000
+        latency: 1
+        msg_queue_size: 80
+        cmd_queue_size: 80
+        pre_requisites_queue_size: 10
+        data_out_queue_size: 100
+        write_buffer_size: 60 
+        write_buffer_high_watermark: 40
+        write_buffer_low_watermark: 8
+        write_ack_latency_ns: 1
+        write_ack_depth_alpha_ns: 0
+        write_ack_depth_beta: 1.0
+        write_ack_depth_threshold: 0
+        write_schedule_policy: "count_based"
+        fr_fcfs_read_phase_ns: 100.0
+        fr_fcfs_write_phase_ns: 100.0
+        fr_fcfs_write_wait_ratio: 1.0
+      memory_buffer_info:
+        freq: 3000000000
+        latency: 1
+        write_buffer_queue_size: 70
+        read_buffer_queue_size: 70
+
+operation_info:
+  global_freq: 1000000000000
+
+topology:
+  instances:
+    - name: "Host_Bridge_0"
+      template: "host_bridge_template"
+
+    - name: "RC_0"
+      template: "rc_hub_template"
+
+    - name: "CXL_MEM_TYPE3_0"
+      template: "type3_dram_endpoint_template"
+
+  links:
+    - ["Host_Bridge_0", "RC_0"]
+    - ["RC_0", "CXL_MEM_TYPE3_0"]
+
+  memory_assign_info:
+    - ["Host_Bridge_0", "CXL_MEM_TYPE3_0", "Single", "0"]
+
+dump:
+  stats_host_dump: "stats_host.txt"
+  stats_tiering_dump: "stats_tiering.txt"
+  stats_memory_dump: "stats_memory.txt"
+  stats_network_dump: "stats_network.txt"
+
+trace:
+  heart_beat_epoch: 1000
+  report_epoch: 100000
+
+mmu:
+  enabled: false
+  page_size: 4096
+  page_table_levels: 2
+  storage_read_latency: 20000000
+  storage_write_latency: 200000000

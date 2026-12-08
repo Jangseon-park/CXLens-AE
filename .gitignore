@@ -1,0 +1,14 @@
+# Runs and redraws of the experiment folders
+/experiments/*/results/
+/experiments/*/plots/
+/experiments/out/
+/experiments/fig1_simulator-comparison/gem5/
+
+# Trace archive unpacked by the sweep drivers
+/experiments/common/shared_mixed_traces/traces/
+
+# Python
+__pycache__/
+*.py[co]
+.venv/
+.DS_Store

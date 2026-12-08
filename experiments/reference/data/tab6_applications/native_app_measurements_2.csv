@@ -1,0 +1,892 @@
+track,workload,conc_or_threads,memory,numa_node,rep,makespan_ms_or_decode_s,qps_or_tok_s,ntok,ipc,l3_stall_pct,notes
+vectordb,milvus_hnsw,8,dram,0,1,14.734,6787.1,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,2,13.818,7236.9,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,3,13.346,7493.1,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,4,13.199,7576.2,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,5,13.051,7662.0,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,6,12.961,7715.7,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,7,12.896,7754.0,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,8,12.814,7803.8,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,9,12.606,7932.7,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,8,dram,0,10,12.729,7856.2,,0.23,74.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=82.2
+vectordb,milvus_hnsw,16,dram,0,1,12.397,8066.5,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,2,11.820,8460.0,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,3,11.415,8760.4,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,4,11.025,9070.6,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,5,10.777,9278.7,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,6,10.739,9311.5,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,7,10.717,9330.9,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,8,10.699,9346.9,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,9,10.511,9513.7,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,16,dram,0,10,10.596,9437.6,,0.14,87.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=148.4
+vectordb,milvus_hnsw,32,dram,0,1,10.630,9407.6,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,2,10.570,9460.9,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,3,10.359,9653.2,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,4,10.195,9809.1,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,5,10.182,9820.9,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,6,10.114,9887.0,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,7,10.300,9708.9,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,8,10.172,9830.7,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,9,10.149,9853.2,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,32,dram,0,10,10.183,9820.5,,0.11,83.7,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.045e+07;cpu_ms_per_batch=288.5
+vectordb,milvus_hnsw,8,cxl_a,3,1,33.187,3013.2,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,2,31.242,3200.8,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,3,29.826,3352.8,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,4,28.678,3486.9,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,5,28.171,3549.7,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,6,27.732,3606.0,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,7,27.358,3655.3,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,8,27.734,3605.7,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,9,27.625,3619.8,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,8,cxl_a,3,10,27.130,3685.9,,0.10,90.4,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=204.0
+vectordb,milvus_hnsw,16,cxl_a,3,1,31.963,3128.6,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,2,30.061,3326.6,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,3,29.022,3445.6,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,4,28.388,3522.6,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,5,27.890,3585.5,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,6,27.763,3602.0,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,7,27.548,3630.0,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,8,27.377,3652.7,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,9,27.145,3683.9,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,16,cxl_a,3,10,27.158,3682.2,,0.05,94.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.042e+07;cpu_ms_per_batch=408.9
+vectordb,milvus_hnsw,32,cxl_a,3,1,27.261,3668.3,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,2,25.759,3882.2,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,3,24.834,4026.7,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,4,23.704,4218.8,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,5,23.653,4227.9,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,6,23.397,4274.0,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,7,23.046,4339.1,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,8,23.104,4328.2,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,9,22.987,4350.2,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,32,cxl_a,3,10,23.421,4269.6,,0.04,94.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.054e+07;cpu_ms_per_batch=687.8
+vectordb,milvus_hnsw,8,cxl_b,4,1,33.199,3012.2,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,2,30.639,3263.8,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,3,29.609,3377.4,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,4,28.836,3467.9,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,5,28.024,3568.4,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,6,27.699,3610.2,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,7,27.334,3658.4,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,8,27.124,3686.8,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,9,27.296,3663.6,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,8,cxl_b,4,10,27.297,3663.3,,0.10,91.5,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.036e+07;cpu_ms_per_batch=187.1
+vectordb,milvus_hnsw,16,cxl_b,4,1,32.340,3092.1,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,2,30.556,3272.7,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,3,29.434,3397.5,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,4,28.737,3479.8,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,5,28.229,3542.5,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,6,27.921,3581.5,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,7,27.726,3606.7,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,8,27.497,3636.8,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,9,27.449,3643.2,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,16,cxl_b,4,10,27.250,3669.8,,0.05,95.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.043e+07;cpu_ms_per_batch=419.1
+vectordb,milvus_hnsw,32,cxl_b,4,1,26.856,3723.6,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,2,24.924,4012.2,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,3,23.691,4221.0,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,4,23.527,4250.4,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,5,23.158,4318.1,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,6,23.059,4336.6,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,7,23.063,4336.0,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,8,22.773,4391.1,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,9,22.523,4440.0,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw,32,cxl_b,4,10,22.431,4458.2,,0.04,94.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=8.053e+07;cpu_ms_per_batch=682.4
+vectordb,milvus_hnsw_sq,8,dram,0,1,5.985,16707.4,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,2,5.587,17897.6,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,3,5.597,17867.2,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,4,5.540,18049.4,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,5,5.413,18473.2,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,6,5.530,18083.9,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,7,5.275,18959.1,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,8,5.257,19022.8,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,9,5.203,19220.9,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,8,dram,0,10,5.189,19273.2,,0.99,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=29.1
+vectordb,milvus_hnsw_sq,16,dram,0,1,3.977,25143.8,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,2,3.383,29562.3,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,3,3.357,29790.8,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,4,3.214,31111.0,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,5,3.127,31976.3,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,6,2.982,33532.5,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,7,2.830,35331.5,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,8,2.857,35004.8,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,9,2.910,34366.8,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,16,dram,0,10,2.889,34617.5,,0.96,21.8,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=35.9
+vectordb,milvus_hnsw_sq,32,dram,0,1,4.006,24960.8,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,2,2.629,38040.7,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,3,2.249,44470.7,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,4,2.137,46790.8,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,5,1.919,52104.9,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,6,2.035,49143.1,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,7,1.950,51289.0,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,8,2.032,49208.2,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,9,1.924,51977.0,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,32,dram,0,10,1.970,50767.8,,1.05,19.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=52.0
+vectordb,milvus_hnsw_sq,8,cxl_a,3,1,11.749,8511.6,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,2,10.333,9678.1,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,3,9.469,10560.9,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,4,8.904,11231.3,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,5,8.414,11885.1,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,6,8.112,12327.9,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,7,7.862,12720.0,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,8,7.790,12836.6,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,9,7.700,12986.5,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,8,cxl_a,3,10,7.421,13475.8,,0.64,36.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.9
+vectordb,milvus_hnsw_sq,16,cxl_a,3,1,9.905,10095.5,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,2,8.116,12321.3,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,3,7.152,13981.6,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,4,6.575,15209.1,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,5,6.190,16156.3,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,6,5.890,16977.0,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,7,5.812,17205.0,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,8,5.536,18064.7,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,9,5.356,18670.1,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,16,cxl_a,3,10,5.253,19037.1,,0.44,41.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=82.3
+vectordb,milvus_hnsw_sq,32,cxl_a,3,1,8.677,11525.0,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,2,6.076,16459.0,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,3,5.508,18156.5,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,4,4.807,20801.5,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,5,4.768,20971.9,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,6,4.901,20405.4,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,7,4.894,20431.5,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,8,4.836,20680.0,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,9,4.726,21157.8,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,32,cxl_a,3,10,4.784,20903.6,,0.43,42.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.410e+08;cpu_ms_per_batch=129.4
+vectordb,milvus_hnsw_sq,8,cxl_b,4,1,11.650,8583.9,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,2,10.210,9794.0,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,3,9.282,10773.5,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,4,8.865,11280.6,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,5,8.957,11163.9,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,6,7.627,13111.5,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,7,8.138,12288.3,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,8,8.004,12494.5,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,9,8.337,11995.1,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,8,cxl_b,4,10,7.871,12705.4,,0.63,35.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.408e+08;cpu_ms_per_batch=55.7
+vectordb,milvus_hnsw_sq,16,cxl_b,4,1,10.392,9623.0,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,2,8.127,12304.2,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,3,6.941,14406.1,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,4,6.469,15458.2,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,5,6.378,15677.8,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,6,5.866,17046.4,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,7,5.648,17704.4,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,8,5.461,18311.5,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,9,5.381,18584.0,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,16,cxl_b,4,10,5.247,19057.8,,0.41,46.2,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=88.4
+vectordb,milvus_hnsw_sq,32,cxl_b,4,1,7.671,13036.4,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,2,6.132,16307.0,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,3,5.381,18582.4,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,4,4.815,20768.8,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,5,4.572,21870.2,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,6,4.564,21909.9,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,7,4.672,21404.5,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,8,4.550,21979.7,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,9,4.370,22884.6,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_sq,32,cxl_b,4,10,4.257,23493.3,,0.43,38.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.409e+08;cpu_ms_per_batch=124.5
+vectordb,milvus_hnsw_pq,8,dram,0,1,4.537,22041.7,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,2,4.503,22205.8,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,3,4.462,22413.1,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,4,4.387,22793.3,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,5,4.472,22362.3,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,6,3.759,26605.6,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,7,4.319,23154.9,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,8,4.314,23178.0,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,9,3.941,25375.6,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,8,dram,0,10,3.913,25553.8,,0.96,-0.2,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=20.5
+vectordb,milvus_hnsw_pq,16,dram,0,1,2.217,45112.7,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,2,2.153,46451.6,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,3,2.128,46981.8,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,4,2.101,47589.1,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,5,2.087,47915.5,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,6,2.157,46364.4,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,7,2.387,41893.6,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,8,2.287,43718.2,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,9,2.119,47190.3,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,16,dram,0,10,2.276,43942.2,,0.99,0.2,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=26.0
+vectordb,milvus_hnsw_pq,32,dram,0,1,2.942,33992.2,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,2,2.093,47778.1,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,3,1.757,56920.3,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,4,1.786,55987.7,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,5,1.910,52347.2,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,6,1.691,59136.5,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,7,1.935,51687.2,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,8,1.669,59902.8,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,9,1.812,55174.3,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,32,dram,0,10,1.696,58967.5,,1.02,0.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=40.6
+vectordb,milvus_hnsw_pq,8,cxl_a,3,1,4.674,21396.0,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,2,4.416,22647.1,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,3,3.766,26556.6,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,4,4.301,23249.0,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,5,4.179,23928.9,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,6,3.794,26356.6,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,7,4.225,23668.5,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,8,3.864,25880.2,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,9,3.839,26048.8,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_a,3,10,3.938,25393.1,,0.98,-1.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,16,cxl_a,3,1,2.419,41336.7,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,2,2.393,41779.9,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,3,2.351,42535.9,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,4,2.374,42120.4,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,5,2.268,44085.5,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,6,2.312,43249.4,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,7,2.096,47720.0,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,8,2.314,43213.0,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,9,2.396,41744.9,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,16,cxl_a,3,10,2.239,44661.7,,1.00,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.069e+08;cpu_ms_per_batch=27.5
+vectordb,milvus_hnsw_pq,32,cxl_a,3,1,3.314,30175.0,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,2,2.324,43038.4,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,3,1.767,56604.2,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,4,1.616,61888.6,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,5,1.765,56669.6,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,6,1.610,62111.5,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,7,1.868,53541.6,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,8,1.678,59583.5,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,9,1.652,60550.4,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,32,cxl_a,3,10,1.637,61093.7,,1.01,1.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.066e+08;cpu_ms_per_batch=41.2
+vectordb,milvus_hnsw_pq,8,cxl_b,4,1,4.644,21531.8,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,2,4.476,22342.3,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,3,4.746,21071.3,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,4,4.574,21860.4,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,5,4.502,22212.1,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,6,4.387,22793.6,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,7,4.409,22678.8,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,8,4.401,22722.2,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,9,4.408,22686.3,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,8,cxl_b,4,10,4.337,23057.7,,0.91,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.067e+08;cpu_ms_per_batch=27.0
+vectordb,milvus_hnsw_pq,16,cxl_b,4,1,2.287,43719.9,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,2,2.331,42892.8,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,3,2.293,43618.6,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,4,2.253,44387.8,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,5,2.222,44997.1,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,6,2.091,47832.1,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,7,2.384,41944.9,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,8,2.188,45695.0,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,9,2.322,43062.3,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,16,cxl_b,4,10,2.200,45444.6,,0.82,1.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.068e+08;cpu_ms_per_batch=33.3
+vectordb,milvus_hnsw_pq,32,cxl_b,4,1,2.913,34332.4,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,2,1.970,50761.2,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,3,1.838,54401.7,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,4,1.613,61982.0,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,5,1.747,57241.5,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,6,1.683,59409.5,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,7,1.642,60910.6,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,8,1.667,59975.3,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,9,1.604,62333.7,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_pq,32,cxl_b,4,10,1.767,56584.9,,0.78,2.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.071e+08;cpu_ms_per_batch=48.9
+vectordb,milvus_hnsw_prq,8,dram,0,1,2.674,37403.7,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,2,2.670,37460.0,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,3,2.563,39015.9,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,4,2.719,36784.4,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,5,2.588,38636.8,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,6,2.514,39775.7,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,7,2.687,37219.1,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,8,2.610,38318.6,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,9,2.493,40111.9,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,8,dram,0,10,2.434,41083.1,,1.94,-0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=8.4
+vectordb,milvus_hnsw_prq,16,dram,0,1,1.399,71477.3,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,2,1.352,73942.2,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,3,1.312,76226.7,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,4,1.342,74519.2,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,5,1.401,71356.8,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,6,1.244,80409.8,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,7,1.338,74743.0,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,8,1.433,69791.8,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,9,1.245,80339.5,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,16,dram,0,10,1.341,74578.6,,1.79,-0.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=15.8
+vectordb,milvus_hnsw_prq,32,dram,0,1,2.397,41710.8,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,2,2.187,45735.2,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,3,1.633,61229.5,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,4,0.973,102788.9,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,5,1.036,96488.3,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,6,0.978,102281.8,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,7,0.938,106568.1,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,8,0.926,108035.6,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,9,0.997,100305.1,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,32,dram,0,10,0.958,104352.4,,1.91,0.1,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.8
+vectordb,milvus_hnsw_prq,8,cxl_a,3,1,2.693,37129.5,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,2,2.649,37756.6,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,3,2.552,39187.5,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,4,2.677,37348.5,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,5,2.640,37872.4,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,6,2.491,40143.7,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,7,2.619,38183.3,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,8,2.670,37450.6,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,9,2.382,41978.7,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,8,cxl_a,3,10,2.424,41259.0,,1.92,0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=13.5
+vectordb,milvus_hnsw_prq,16,cxl_a,3,1,1.262,79230.3,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,2,1.663,60148.4,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,3,1.418,70498.6,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,4,1.389,71999.8,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,5,1.502,66558.4,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,6,1.260,79385.5,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,7,1.332,75078.9,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,8,1.460,68478.3,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,9,1.253,79788.5,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,16,cxl_a,3,10,1.341,74593.6,,1.75,-0.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=17.1
+vectordb,milvus_hnsw_prq,32,cxl_a,3,1,2.528,39555.6,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,2,2.202,45406.7,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,3,1.402,71349.1,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,4,1.018,98242.9,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,5,1.034,96707.8,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,6,0.970,103048.8,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,7,0.937,106773.6,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,8,1.090,91777.3,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,9,1.042,96009.5,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,32,cxl_a,3,10,0.967,103399.5,,1.88,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.5
+vectordb,milvus_hnsw_prq,8,cxl_b,4,1,2.623,38124.3,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,2,2.663,37547.8,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,3,2.543,39322.7,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,4,2.616,38229.7,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,5,2.650,37734.8,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,6,2.573,38866.8,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,7,2.626,38084.3,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,8,2.649,37754.1,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,9,2.525,39601.9,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,8,cxl_b,4,10,2.554,39150.2,,1.90,-0.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.134e+08;cpu_ms_per_batch=12.2
+vectordb,milvus_hnsw_prq,16,cxl_b,4,1,1.365,73258.9,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,2,1.384,72233.2,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,3,1.372,72890.7,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,4,1.236,80918.1,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,5,1.429,69993.0,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,6,1.407,71048.8,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,7,1.241,80555.8,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,8,1.426,70144.4,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,9,1.420,70441.0,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,16,cxl_b,4,10,1.242,80491.4,,1.77,0.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.135e+08;cpu_ms_per_batch=15.6
+vectordb,milvus_hnsw_prq,32,cxl_b,4,1,2.372,42160.3,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,2,2.311,43271.6,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,3,1.990,50246.4,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,4,1.200,83360.8,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,5,1.040,96146.8,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,6,0.993,100688.3,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,7,1.100,90901.9,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,8,1.031,97003.6,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,9,1.001,99946.6,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_hnsw_prq,32,cxl_b,4,10,0.939,106491.1,,2.05,-0.2,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.138e+08;cpu_ms_per_batch=23.2
+vectordb,milvus_ivf_flat,8,dram,0,1,125.901,794.3,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,2,125.826,794.7,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,3,126.403,791.1,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,4,125.856,794.6,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,5,125.160,799.0,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,6,125.578,796.3,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,7,125.310,798.0,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,8,125.805,794.9,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,9,124.282,804.6,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,8,dram,0,10,124.975,800.2,,0.11,90.6,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=883.5
+vectordb,milvus_ivf_flat,16,dram,0,1,122.890,813.7,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,2,123.706,808.4,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,3,124.906,800.6,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,4,122.824,814.2,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,5,122.598,815.7,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,6,124.148,805.5,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,7,123.665,808.6,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,8,123.861,807.4,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,9,122.971,813.2,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,16,dram,0,10,123.192,811.7,,0.05,94.9,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=1784.6
+vectordb,milvus_ivf_flat,32,dram,0,1,121.384,823.8,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,2,121.480,823.2,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,3,123.392,810.4,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,4,121.040,826.2,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,5,120.835,827.6,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,6,121.001,826.4,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,7,120.267,831.5,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,8,121.799,821.0,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,9,121.118,825.6,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,32,dram,0,10,120.108,832.6,,0.04,92.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=3546.8
+vectordb,milvus_ivf_flat,8,cxl_a,3,1,360.221,277.6,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,2,358.895,278.6,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,3,360.355,277.5,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,4,358.376,279.0,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,5,359.264,278.3,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,6,358.866,278.7,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,7,360.234,277.6,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,8,360.407,277.5,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,9,360.613,277.3,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,8,cxl_a,3,10,360.012,277.8,,0.04,96.8,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2735.7
+vectordb,milvus_ivf_flat,16,cxl_a,3,1,356.554,280.5,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,2,353.937,282.5,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,3,355.156,281.6,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,4,354.907,281.8,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,5,355.585,281.2,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,6,354.627,282.0,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,7,358.233,279.1,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,8,357.832,279.5,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,9,355.786,281.1,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,16,cxl_a,3,10,353.966,282.5,,0.02,98.1,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5336.1
+vectordb,milvus_ivf_flat,32,cxl_a,3,1,345.287,289.6,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,2,345.056,289.8,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,3,345.660,289.3,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,4,347.132,288.1,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,5,346.823,288.3,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,6,346.369,288.7,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,7,347.894,287.4,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,8,343.539,291.1,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,9,344.043,290.7,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,32,cxl_a,3,10,346.738,288.4,,0.01,96.9,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10315.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,1,366.354,273.0,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,2,363.172,275.4,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,3,359.086,278.5,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,4,359.593,278.1,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,5,358.511,278.9,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,6,364.428,274.4,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,7,362.742,275.7,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,8,359.452,278.2,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,9,358.505,278.9,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,8,cxl_b,4,10,359.664,278.0,,0.04,96.8,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.835e+08;cpu_ms_per_batch=2688.0
+vectordb,milvus_ivf_flat,16,cxl_b,4,1,354.407,282.2,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,2,355.390,281.4,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,3,355.524,281.3,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,4,353.901,282.6,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,5,355.022,281.7,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,6,358.870,278.7,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,7,356.008,280.9,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,8,353.857,282.6,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,9,354.505,282.1,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,16,cxl_b,4,10,354.818,281.8,,0.02,98.1,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.836e+08;cpu_ms_per_batch=5282.8
+vectordb,milvus_ivf_flat,32,cxl_b,4,1,345.843,289.1,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,2,349.798,285.9,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,3,346.010,289.0,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,4,343.643,291.0,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,5,346.354,288.7,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,6,345.804,289.2,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,7,347.363,287.9,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,8,348.264,287.1,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,9,345.525,289.4,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_flat,32,cxl_b,4,10,345.774,289.2,,0.01,96.3,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=3.837e+08;cpu_ms_per_batch=10429.4
+vectordb,milvus_ivf_sq8,8,dram,0,1,42.364,2360.5,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,2,41.997,2381.1,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,3,42.162,2371.8,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,4,43.076,2321.5,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,5,41.990,2381.5,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,6,42.341,2361.8,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,7,38.082,2625.9,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,8,42.156,2372.1,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,9,41.026,2437.5,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,8,dram,0,10,42.188,2370.3,,1.04,19.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=282.5
+vectordb,milvus_ivf_sq8,16,dram,0,1,24.124,4145.2,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,2,23.826,4197.1,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,3,23.658,4227.0,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,4,25.724,3887.4,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,5,23.619,4233.8,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,6,23.484,4258.2,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,7,25.715,3888.7,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,8,23.801,4201.5,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,9,23.658,4226.9,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,16,dram,0,10,23.582,4240.5,,0.89,21.7,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=339.4
+vectordb,milvus_ivf_sq8,32,dram,0,1,18.303,5463.7,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,2,17.642,5668.2,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,3,17.930,5577.2,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,4,17.910,5583.3,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,5,17.549,5698.4,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,6,19.510,5125.5,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,7,18.121,5518.6,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,8,17.741,5636.6,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,9,18.402,5434.3,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,32,dram,0,10,18.944,5278.8,,0.91,22.4,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=496.8
+vectordb,milvus_ivf_sq8,8,cxl_a,3,1,65.612,1524.1,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,2,70.098,1426.6,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,3,71.780,1393.1,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,4,69.732,1434.1,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,5,70.312,1422.2,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,6,70.092,1426.7,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,7,63.910,1564.7,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,8,63.877,1565.5,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,9,70.153,1425.4,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,8,cxl_a,3,10,64.493,1550.6,,0.62,31.9,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=482.7
+vectordb,milvus_ivf_sq8,16,cxl_a,3,1,49.618,2015.4,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,2,50.475,1981.2,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,3,50.145,1994.2,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,4,49.656,2013.9,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,5,50.781,1969.2,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,6,49.422,2023.4,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,7,50.067,1997.3,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,8,50.033,1998.7,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,9,49.304,2028.2,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,16,cxl_a,3,10,49.166,2033.9,,0.42,35.5,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=715.4
+vectordb,milvus_ivf_sq8,32,cxl_a,3,1,46.460,2152.4,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,2,47.280,2115.1,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,3,46.727,2140.1,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,4,46.109,2168.8,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,5,46.390,2155.6,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,6,44.894,2227.5,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,7,44.765,2233.9,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,8,45.678,2189.2,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,9,46.090,2169.7,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,32,cxl_a,3,10,46.126,2168.0,,0.35,34.5,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1292.5
+vectordb,milvus_ivf_sq8,8,cxl_b,4,1,76.732,1303.2,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,2,74.959,1334.1,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,3,75.365,1326.9,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,4,75.586,1323.0,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,5,68.697,1455.7,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,6,76.509,1307.0,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,7,75.975,1316.2,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,8,75.438,1325.6,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,9,70.394,1420.6,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,8,cxl_b,4,10,67.730,1476.4,,0.58,33.1,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=517.1
+vectordb,milvus_ivf_sq8,16,cxl_b,4,1,50.881,1965.4,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,2,51.693,1934.5,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,3,50.024,1999.0,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,4,50.505,1980.0,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,5,49.956,2001.8,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,6,49.862,2005.5,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,7,49.770,2009.3,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,8,53.585,1866.2,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,9,50.317,1987.4,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,16,cxl_b,4,10,50.016,1999.4,,0.42,35.5,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=714.7
+vectordb,milvus_ivf_sq8,32,cxl_b,4,1,45.581,2193.9,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,2,45.931,2177.2,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,3,45.894,2178.9,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,4,45.687,2188.8,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,5,45.230,2210.9,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,6,45.351,2205.0,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,7,45.083,2218.1,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,8,45.150,2214.8,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,9,45.218,2211.5,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_sq8,32,cxl_b,4,10,45.651,2190.5,,0.34,34.4,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.198e+09;cpu_ms_per_batch=1317.6
+vectordb,milvus_ivf_pq,8,dram,0,1,27.952,3577.5,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,2,28.027,3567.9,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,3,28.200,3546.1,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,4,28.037,3566.7,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,5,29.350,3407.1,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,6,28.065,3563.1,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,7,24.820,4029.0,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,8,28.086,3560.5,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,9,28.168,3550.1,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,8,dram,0,10,28.745,3478.9,,2.57,0.0,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=183.8
+vectordb,milvus_ivf_pq,16,dram,0,1,13.871,7209.2,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,2,13.984,7151.0,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,3,14.415,6937.2,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,4,13.824,7233.7,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,5,13.762,7266.6,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,6,13.825,7233.5,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,7,14.163,7060.7,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,8,13.732,7282.2,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,9,13.671,7314.8,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,16,dram,0,10,14.786,6763.1,,2.56,0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=191.9
+vectordb,milvus_ivf_pq,32,dram,0,1,10.961,9123.2,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,2,10.998,9092.3,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,3,11.580,8635.3,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,4,10.803,9256.4,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,5,10.731,9318.7,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,6,10.835,9229.1,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,7,10.742,9309.1,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,8,10.857,9210.6,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,9,10.992,9097.5,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,32,dram,0,10,11.028,9068.0,,2.58,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=284.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,1,28.301,3533.5,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,2,29.400,3401.3,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,3,28.016,3569.3,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,4,28.008,3570.4,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,5,24.876,4020.0,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,6,28.331,3529.7,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,7,29.042,3443.3,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,8,26.061,3837.2,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,9,24.855,4023.4,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,8,cxl_a,3,10,27.924,3581.2,,2.58,-0.1,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=190.7
+vectordb,milvus_ivf_pq,16,cxl_a,3,1,13.332,7501.0,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,2,13.727,7284.8,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,3,13.814,7239.0,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,4,13.793,7250.1,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,5,14.225,7030.1,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,6,13.762,7266.3,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,7,13.528,7392.2,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,8,13.415,7454.2,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,9,13.364,7482.7,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,16,cxl_a,3,10,13.742,7277.1,,2.56,-0.0,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=192.5
+vectordb,milvus_ivf_pq,32,cxl_a,3,1,10.966,9119.0,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,2,10.642,9397.0,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,3,10.751,9301.7,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,4,10.751,9301.1,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,5,10.751,9301.2,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,6,10.729,9320.3,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,7,10.793,9265.7,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,8,11.489,8703.9,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,9,10.650,9390.0,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,32,cxl_a,3,10,10.512,9512.8,,2.56,0.0,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=286.8
+vectordb,milvus_ivf_pq,8,cxl_b,4,1,29.426,3398.4,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,2,25.817,3873.4,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,3,28.661,3489.1,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,4,28.254,3539.3,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,5,28.095,3559.4,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,6,28.027,3568.0,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,7,27.975,3574.6,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,8,28.467,3512.9,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,9,27.934,3579.8,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,8,cxl_b,4,10,28.189,3547.5,,2.59,-0.0,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=186.3
+vectordb,milvus_ivf_pq,16,cxl_b,4,1,15.338,6519.7,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,2,13.821,7235.2,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,3,13.854,7218.2,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,4,13.743,7276.3,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,5,13.386,7470.7,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,6,13.702,7298.3,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,7,14.941,6692.9,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,8,13.794,7249.6,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,9,13.333,7500.2,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,16,cxl_b,4,10,14.070,7107.3,,2.76,0.0,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=177.9
+vectordb,milvus_ivf_pq,32,cxl_b,4,1,10.682,9361.3,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,2,10.921,9156.3,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,3,10.996,9094.2,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,4,11.314,8838.8,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,5,10.803,9256.9,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,6,10.803,9256.8,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,7,10.791,9266.6,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,8,11.029,9066.6,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,9,12.012,8325.0,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_ivf_pq,32,cxl_b,4,10,12.507,7995.7,,2.59,-0.1,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=1.952e+09;cpu_ms_per_batch=283.7
+vectordb,milvus_scann,8,dram,0,1,4.819,20750.4,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,2,4.497,22235.2,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,3,4.226,23662.1,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,4,4.000,24998.8,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,5,4.064,24605.2,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,6,4.089,24455.7,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,7,4.052,24677.4,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,8,4.987,20053.5,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,9,4.593,21773.0,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,8,dram,0,10,4.603,21722.8,,4.01,0.3,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=21.6
+vectordb,milvus_scann,16,dram,0,1,2.548,39239.0,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,2,2.513,39800.6,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,3,2.516,39747.1,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,4,2.641,37864.2,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,5,2.488,40188.3,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,6,2.558,39096.3,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,7,2.434,41079.1,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,8,2.478,40353.3,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,9,2.577,38800.6,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,16,dram,0,10,2.385,41926.5,,3.58,0.6,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.9
+vectordb,milvus_scann,32,dram,0,1,3.091,32349.9,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,2,2.114,47304.2,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,3,1.823,54840.1,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,4,1.759,56854.7,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,5,1.804,55435.7,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,6,1.782,56122.6,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,7,1.870,53479.0,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,8,1.818,54998.6,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,9,1.790,55856.0,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,32,dram,0,10,1.927,51889.2,,4.41,0.2,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=41.1
+vectordb,milvus_scann,8,cxl_a,3,1,5.939,16836.6,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,2,4.007,24956.7,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,3,4.474,22352.6,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,4,4.469,22375.2,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,5,4.553,21965.0,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,6,4.542,22017.2,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,7,4.521,22117.0,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,8,4.521,22117.3,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,9,4.512,22163.9,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,8,cxl_a,3,10,4.462,22409.4,,3.96,0.5,cores=0-7;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=29.3
+vectordb,milvus_scann,16,cxl_a,3,1,2.802,35690.6,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,2,2.491,40138.9,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,3,2.481,40304.0,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,4,2.505,39926.2,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,5,2.385,41926.8,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,6,2.520,39689.3,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,7,2.496,40056.5,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,8,2.506,39906.5,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,9,2.460,40650.1,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,16,cxl_a,3,10,2.433,41101.7,,3.59,-0.3,cores=0-15;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=31.0
+vectordb,milvus_scann,32,cxl_a,3,1,3.265,30628.8,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,2,2.016,49598.0,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,3,1.773,56402.6,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,4,1.750,57136.0,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,5,1.800,55566.1,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,6,1.698,58883.5,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,7,1.823,54866.5,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,8,1.806,55363.1,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,9,1.918,52128.4,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,32,cxl_a,3,10,1.862,53705.3,,3.96,-0.3,cores=0-31;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.512e+08;cpu_ms_per_batch=46.2
+vectordb,milvus_scann,8,cxl_b,4,1,6.657,15022.8,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,2,5.405,18501.6,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,3,5.023,19910.3,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,4,4.871,20528.5,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,5,4.837,20674.4,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,6,4.838,20668.3,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,7,4.807,20800.9,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,8,4.817,20757.9,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,9,4.786,20894.1,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,8,cxl_b,4,10,4.777,20934.0,,3.57,0.6,cores=32-39;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=28.7
+vectordb,milvus_scann,16,cxl_b,4,1,3.105,32203.2,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,2,2.673,37408.2,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,3,2.666,37502.7,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,4,2.629,38038.0,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,5,2.476,40381.1,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,6,2.653,37691.4,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,7,2.569,38929.5,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,8,2.404,41589.3,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,9,2.563,39011.1,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,16,cxl_b,4,10,2.397,41711.1,,3.35,1.6,cores=32-47;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=37.5
+vectordb,milvus_scann,32,cxl_b,4,1,2.737,36530.0,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,2,1.740,57462.9,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,3,1.829,54687.0,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,4,1.900,52625.4,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,5,1.952,51242.3,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,6,1.872,53429.5,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,7,1.974,50663.0,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,8,1.948,51329.1,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,9,1.973,50695.8,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+vectordb,milvus_scann,32,cxl_b,4,10,1.867,53573.4,,4.46,-0.0,cores=32-63;nq=100;prebuilt index;warmup+10 reps;OPENBLAS_NUM_THREADS=1;inst_per_batch=4.511e+08;cpu_ms_per_batch=36.6
+llm,llama_decode_olmoe1b7b,2,dram,0,1,1.2491,24.82,32,,,cores=0-1;eval_runs=31;prompt_ms=128.47;wall_s=4.25
+llm,llama_decode_olmoe1b7b,2,dram,0,2,1.2481,24.84,32,,,cores=0-1;eval_runs=31;prompt_ms=127.97;wall_s=4.21
+llm,llama_decode_olmoe1b7b,2,dram,0,3,1.2478,24.84,32,,,cores=0-1;eval_runs=31;prompt_ms=131.47;wall_s=4.20
+llm,llama_decode_olmoe1b7b,2,dram,0,1,0.1215,24.70,4,,,cores=0-1;eval_runs=3;prompt_ms=128.08;wall_s=3.07
+llm,llama_decode_olmoe1b7b,2,dram,0,2,0.1215,24.69,4,,,cores=0-1;eval_runs=3;prompt_ms=128.10;wall_s=3.07
+llm,llama_decode_olmoe1b7b,2,dram,0,3,0.1214,24.71,4,,,cores=0-1;eval_runs=3;prompt_ms=128.10;wall_s=3.07
+llm,llama_decode_olmoe1b7b,4,dram,0,1,0.7031,44.09,32,,,cores=0-3;eval_runs=31;prompt_ms=70.52;wall_s=3.59
+llm,llama_decode_olmoe1b7b,4,dram,0,2,0.7027,44.11,32,,,cores=0-3;eval_runs=31;prompt_ms=70.62;wall_s=3.58
+llm,llama_decode_olmoe1b7b,4,dram,0,3,0.7031,44.09,32,,,cores=0-3;eval_runs=31;prompt_ms=70.40;wall_s=3.59
+llm,llama_decode_olmoe1b7b,4,dram,0,1,0.0684,43.85,4,,,cores=0-3;eval_runs=3;prompt_ms=70.31;wall_s=2.94
+llm,llama_decode_olmoe1b7b,4,dram,0,2,0.0685,43.78,4,,,cores=0-3;eval_runs=3;prompt_ms=70.67;wall_s=2.93
+llm,llama_decode_olmoe1b7b,4,dram,0,3,0.0685,43.80,4,,,cores=0-3;eval_runs=3;prompt_ms=70.45;wall_s=2.93
+llm,llama_decode_olmoe1b7b,8,dram,0,1,0.4544,68.23,32,,,cores=0-7;eval_runs=31;prompt_ms=44.16;wall_s=3.30
+llm,llama_decode_olmoe1b7b,8,dram,0,2,0.4546,68.18,32,,,cores=0-7;eval_runs=31;prompt_ms=44.16;wall_s=3.30
+llm,llama_decode_olmoe1b7b,8,dram,0,3,0.4561,67.97,32,,,cores=0-7;eval_runs=31;prompt_ms=44.96;wall_s=3.31
+llm,llama_decode_olmoe1b7b,8,dram,0,1,0.0448,66.92,4,,,cores=0-7;eval_runs=3;prompt_ms=44.69;wall_s=2.89
+llm,llama_decode_olmoe1b7b,8,dram,0,2,0.0450,66.75,4,,,cores=0-7;eval_runs=3;prompt_ms=44.18;wall_s=2.89
+llm,llama_decode_olmoe1b7b,8,dram,0,3,0.0448,67.02,4,,,cores=0-7;eval_runs=3;prompt_ms=44.49;wall_s=2.88
+llm,llama_decode_phi3,2,dram,0,1,3.9801,7.79,32,,,cores=0-1;eval_runs=31;prompt_ms=356.94;wall_s=5.77
+llm,llama_decode_phi3,2,dram,0,2,3.9835,7.78,32,,,cores=0-1;eval_runs=31;prompt_ms=356.93;wall_s=5.76
+llm,llama_decode_phi3,2,dram,0,3,3.9858,7.78,32,,,cores=0-1;eval_runs=31;prompt_ms=356.49;wall_s=5.76
+llm,llama_decode_phi3,2,dram,0,1,0.3834,7.82,4,,,cores=0-1;eval_runs=3;prompt_ms=356.21;wall_s=2.15
+llm,llama_decode_phi3,2,dram,0,2,0.3832,7.83,4,,,cores=0-1;eval_runs=3;prompt_ms=355.89;wall_s=2.14
+llm,llama_decode_phi3,2,dram,0,3,0.3840,7.81,4,,,cores=0-1;eval_runs=3;prompt_ms=356.33;wall_s=2.14
+llm,llama_decode_phi3,4,dram,0,1,2.1823,14.21,32,,,cores=0-3;eval_runs=31;prompt_ms=178.71;wall_s=3.71
+llm,llama_decode_phi3,4,dram,0,2,2.1835,14.20,32,,,cores=0-3;eval_runs=31;prompt_ms=232.95;wall_s=3.75
+llm,llama_decode_phi3,4,dram,0,3,2.1791,14.23,32,,,cores=0-3;eval_runs=31;prompt_ms=178.40;wall_s=3.71
+llm,llama_decode_phi3,4,dram,0,1,0.2108,14.23,4,,,cores=0-3;eval_runs=3;prompt_ms=178.79;wall_s=1.74
+llm,llama_decode_phi3,4,dram,0,2,0.2111,14.21,4,,,cores=0-3;eval_runs=3;prompt_ms=178.67;wall_s=1.72
+llm,llama_decode_phi3,4,dram,0,3,0.2105,14.25,4,,,cores=0-3;eval_runs=3;prompt_ms=178.62;wall_s=1.73
+llm,llama_decode_phi3,8,dram,0,1,1.3760,22.53,32,,,cores=0-7;eval_runs=31;prompt_ms=95.72;wall_s=2.79
+llm,llama_decode_phi3,8,dram,0,2,1.3730,22.58,32,,,cores=0-7;eval_runs=31;prompt_ms=161.37;wall_s=2.85
+llm,llama_decode_phi3,8,dram,0,3,1.3724,22.59,32,,,cores=0-7;eval_runs=31;prompt_ms=95.45;wall_s=2.78
+llm,llama_decode_phi3,8,dram,0,1,0.1337,22.44,4,,,cores=0-7;eval_runs=3;prompt_ms=95.66;wall_s=1.55
+llm,llama_decode_phi3,8,dram,0,2,0.1338,22.42,4,,,cores=0-7;eval_runs=3;prompt_ms=108.86;wall_s=1.55
+llm,llama_decode_phi3,8,dram,0,3,0.1346,22.30,4,,,cores=0-7;eval_runs=3;prompt_ms=95.44;wall_s=1.54
+llm,llama_decode_gemma3_12b,2,dram,0,1,11.9438,2.60,32,,,cores=0-1;eval_runs=31;prompt_ms=969.54;wall_s=17.99
+llm,llama_decode_gemma3_12b,2,dram,0,2,12.0061,2.58,32,,,cores=0-1;eval_runs=31;prompt_ms=968.29;wall_s=18.02
+llm,llama_decode_gemma3_12b,2,dram,0,3,11.9426,2.60,32,,,cores=0-1;eval_runs=31;prompt_ms=966.74;wall_s=17.94
+llm,llama_decode_gemma3_12b,2,dram,0,1,1.1573,2.59,4,,,cores=0-1;eval_runs=3;prompt_ms=967.37;wall_s=7.16
+llm,llama_decode_gemma3_12b,2,dram,0,2,1.1570,2.59,4,,,cores=0-1;eval_runs=3;prompt_ms=966.40;wall_s=7.17
+llm,llama_decode_gemma3_12b,2,dram,0,3,1.1559,2.60,4,,,cores=0-1;eval_runs=3;prompt_ms=967.14;wall_s=7.17
+llm,llama_decode_gemma3_12b,4,dram,0,1,6.6872,4.64,32,,,cores=0-3;eval_runs=31;prompt_ms=481.38;wall_s=12.05
+llm,llama_decode_gemma3_12b,4,dram,0,2,6.6837,4.64,32,,,cores=0-3;eval_runs=31;prompt_ms=481.16;wall_s=12.04
+llm,llama_decode_gemma3_12b,4,dram,0,3,6.6841,4.64,32,,,cores=0-3;eval_runs=31;prompt_ms=481.31;wall_s=12.06
+llm,llama_decode_gemma3_12b,4,dram,0,1,0.6463,4.64,4,,,cores=0-3;eval_runs=3;prompt_ms=481.71;wall_s=6.00
+llm,llama_decode_gemma3_12b,4,dram,0,2,0.6462,4.64,4,,,cores=0-3;eval_runs=3;prompt_ms=480.98;wall_s=6.00
+llm,llama_decode_gemma3_12b,4,dram,0,3,0.6465,4.64,4,,,cores=0-3;eval_runs=3;prompt_ms=481.45;wall_s=6.00
+llm,llama_decode_gemma3_12b,8,dram,0,1,4.3405,7.14,32,,,cores=0-7;eval_runs=31;prompt_ms=257.98;wall_s=9.42
+llm,llama_decode_gemma3_12b,8,dram,0,2,4.3357,7.15,32,,,cores=0-7;eval_runs=31;prompt_ms=257.80;wall_s=9.43
+llm,llama_decode_gemma3_12b,8,dram,0,3,4.3368,7.15,32,,,cores=0-7;eval_runs=31;prompt_ms=258.01;wall_s=9.41
+llm,llama_decode_gemma3_12b,8,dram,0,1,0.4197,7.15,4,,,cores=0-7;eval_runs=3;prompt_ms=260.28;wall_s=5.49
+llm,llama_decode_gemma3_12b,8,dram,0,2,0.4198,7.15,4,,,cores=0-7;eval_runs=3;prompt_ms=261.37;wall_s=5.44
+llm,llama_decode_gemma3_12b,8,dram,0,3,0.4197,7.15,4,,,cores=0-7;eval_runs=3;prompt_ms=257.84;wall_s=5.46
+llm,llama_decode_olmoe1b7b,2,cxl_a,3,1,1.9385,15.99,32,,,cores=0-1;eval_runs=31;prompt_ms=184.36;wall_s=5.21
+llm,llama_decode_olmoe1b7b,2,cxl_a,3,2,1.9370,16.00,32,,,cores=0-1;eval_runs=31;prompt_ms=184.03;wall_s=5.18
+llm,llama_decode_olmoe1b7b,2,cxl_a,3,3,1.9361,16.01,32,,,cores=0-1;eval_runs=31;prompt_ms=184.47;wall_s=5.18
+llm,llama_decode_olmoe1b7b,2,cxl_a,3,1,0.1888,15.89,4,,,cores=0-1;eval_runs=3;prompt_ms=185.78;wall_s=3.42
+llm,llama_decode_olmoe1b7b,2,cxl_a,3,2,0.1880,15.96,4,,,cores=0-1;eval_runs=3;prompt_ms=184.41;wall_s=3.43
+llm,llama_decode_olmoe1b7b,2,cxl_a,3,3,0.1879,15.97,4,,,cores=0-1;eval_runs=3;prompt_ms=184.08;wall_s=3.41
+llm,llama_decode_olmoe1b7b,4,cxl_a,3,1,1.1187,27.71,32,,,cores=0-3;eval_runs=31;prompt_ms=104.39;wall_s=4.26
+llm,llama_decode_olmoe1b7b,4,cxl_a,3,2,1.1170,27.75,32,,,cores=0-3;eval_runs=31;prompt_ms=104.07;wall_s=4.25
+llm,llama_decode_olmoe1b7b,4,cxl_a,3,3,1.1173,27.75,32,,,cores=0-3;eval_runs=31;prompt_ms=104.42;wall_s=4.26
+llm,llama_decode_olmoe1b7b,4,cxl_a,3,1,0.1090,27.51,4,,,cores=0-3;eval_runs=3;prompt_ms=104.57;wall_s=3.24
+llm,llama_decode_olmoe1b7b,4,cxl_a,3,2,0.1090,27.52,4,,,cores=0-3;eval_runs=3;prompt_ms=104.24;wall_s=3.22
+llm,llama_decode_olmoe1b7b,4,cxl_a,3,3,0.1090,27.53,4,,,cores=0-3;eval_runs=3;prompt_ms=104.25;wall_s=3.23
+llm,llama_decode_olmoe1b7b,8,cxl_a,3,1,0.9836,31.52,32,,,cores=0-7;eval_runs=31;prompt_ms=86.01;wall_s=4.09
+llm,llama_decode_olmoe1b7b,8,cxl_a,3,2,0.9839,31.51,32,,,cores=0-7;eval_runs=31;prompt_ms=86.43;wall_s=4.09
+llm,llama_decode_olmoe1b7b,8,cxl_a,3,3,0.9763,31.75,32,,,cores=0-7;eval_runs=31;prompt_ms=89.41;wall_s=4.09
+llm,llama_decode_olmoe1b7b,8,cxl_a,3,1,0.0965,31.09,4,,,cores=0-7;eval_runs=3;prompt_ms=85.91;wall_s=3.19
+llm,llama_decode_olmoe1b7b,8,cxl_a,3,2,0.0968,30.99,4,,,cores=0-7;eval_runs=3;prompt_ms=86.11;wall_s=3.19
+llm,llama_decode_olmoe1b7b,8,cxl_a,3,3,0.0967,31.03,4,,,cores=0-7;eval_runs=3;prompt_ms=86.14;wall_s=3.20
+llm,llama_decode_phi3,2,cxl_a,3,1,6.0961,5.09,32,,,cores=0-1;eval_runs=31;prompt_ms=444.91;wall_s=8.07
+llm,llama_decode_phi3,2,cxl_a,3,2,6.0963,5.09,32,,,cores=0-1;eval_runs=31;prompt_ms=445.51;wall_s=8.05
+llm,llama_decode_phi3,2,cxl_a,3,3,6.0969,5.08,32,,,cores=0-1;eval_runs=31;prompt_ms=445.96;wall_s=8.06
+llm,llama_decode_phi3,2,cxl_a,3,1,0.5880,5.10,4,,,cores=0-1;eval_runs=3;prompt_ms=446.44;wall_s=2.54
+llm,llama_decode_phi3,2,cxl_a,3,2,0.5887,5.10,4,,,cores=0-1;eval_runs=3;prompt_ms=445.30;wall_s=2.54
+llm,llama_decode_phi3,2,cxl_a,3,3,0.5877,5.10,4,,,cores=0-1;eval_runs=3;prompt_ms=445.45;wall_s=2.54
+llm,llama_decode_phi3,4,cxl_a,3,1,3.4961,8.87,32,,,cores=0-3;eval_runs=31;prompt_ms=220.77;wall_s=5.14
+llm,llama_decode_phi3,4,cxl_a,3,2,3.4863,8.89,32,,,cores=0-3;eval_runs=31;prompt_ms=219.91;wall_s=5.14
+llm,llama_decode_phi3,4,cxl_a,3,3,3.4876,8.89,32,,,cores=0-3;eval_runs=31;prompt_ms=220.00;wall_s=5.14
+llm,llama_decode_phi3,4,cxl_a,3,1,0.3376,8.89,4,,,cores=0-3;eval_runs=3;prompt_ms=220.63;wall_s=1.98
+llm,llama_decode_phi3,4,cxl_a,3,2,0.3392,8.84,4,,,cores=0-3;eval_runs=3;prompt_ms=220.13;wall_s=1.98
+llm,llama_decode_phi3,4,cxl_a,3,3,0.3390,8.85,4,,,cores=0-3;eval_runs=3;prompt_ms=219.77;wall_s=1.98
+llm,llama_decode_phi3,8,cxl_a,3,1,3.0281,10.24,32,,,cores=0-7;eval_runs=31;prompt_ms=139.89;wall_s=4.58
+llm,llama_decode_phi3,8,cxl_a,3,2,3.0113,10.29,32,,,cores=0-7;eval_runs=31;prompt_ms=139.01;wall_s=4.56
+llm,llama_decode_phi3,8,cxl_a,3,3,3.0185,10.27,32,,,cores=0-7;eval_runs=31;prompt_ms=140.16;wall_s=4.57
+llm,llama_decode_phi3,8,cxl_a,3,1,0.2971,10.10,4,,,cores=0-7;eval_runs=3;prompt_ms=140.22;wall_s=1.84
+llm,llama_decode_phi3,8,cxl_a,3,2,0.2959,10.14,4,,,cores=0-7;eval_runs=3;prompt_ms=139.40;wall_s=1.85
+llm,llama_decode_phi3,8,cxl_a,3,3,0.2974,10.09,4,,,cores=0-7;eval_runs=3;prompt_ms=140.01;wall_s=1.84
+llm,llama_decode_gemma3_12b,2,cxl_a,3,1,18.9163,1.64,32,,,cores=0-1;eval_runs=31;prompt_ms=1283.88;wall_s=25.83
+llm,llama_decode_gemma3_12b,2,cxl_a,3,2,18.9196,1.64,32,,,cores=0-1;eval_runs=31;prompt_ms=1283.97;wall_s=25.82
+llm,llama_decode_gemma3_12b,2,cxl_a,3,3,18.9141,1.64,32,,,cores=0-1;eval_runs=31;prompt_ms=1282.99;wall_s=25.80
+llm,llama_decode_gemma3_12b,2,cxl_a,3,1,1.8293,1.64,4,,,cores=0-1;eval_runs=3;prompt_ms=1282.54;wall_s=8.68
+llm,llama_decode_gemma3_12b,2,cxl_a,3,2,1.8296,1.64,4,,,cores=0-1;eval_runs=3;prompt_ms=1284.19;wall_s=8.69
+llm,llama_decode_gemma3_12b,2,cxl_a,3,3,1.8275,1.64,4,,,cores=0-1;eval_runs=3;prompt_ms=1283.26;wall_s=8.68
+llm,llama_decode_gemma3_12b,4,cxl_a,3,1,10.9261,2.84,32,,,cores=0-3;eval_runs=31;prompt_ms=639.16;wall_s=16.90
+llm,llama_decode_gemma3_12b,4,cxl_a,3,2,10.9267,2.84,32,,,cores=0-3;eval_runs=31;prompt_ms=639.05;wall_s=16.91
+llm,llama_decode_gemma3_12b,4,cxl_a,3,3,10.9251,2.84,32,,,cores=0-3;eval_runs=31;prompt_ms=640.04;wall_s=16.92
+llm,llama_decode_gemma3_12b,4,cxl_a,3,1,1.0581,2.84,4,,,cores=0-3;eval_runs=3;prompt_ms=639.85;wall_s=7.02
+llm,llama_decode_gemma3_12b,4,cxl_a,3,2,1.0583,2.83,4,,,cores=0-3;eval_runs=3;prompt_ms=639.10;wall_s=7.01
+llm,llama_decode_gemma3_12b,4,cxl_a,3,3,1.0576,2.84,4,,,cores=0-3;eval_runs=3;prompt_ms=639.43;wall_s=7.02
+llm,llama_decode_gemma3_12b,8,cxl_a,3,1,9.7481,3.18,32,,,cores=0-7;eval_runs=31;prompt_ms=420.85;wall_s=15.47
+llm,llama_decode_gemma3_12b,8,cxl_a,3,2,9.7500,3.18,32,,,cores=0-7;eval_runs=31;prompt_ms=433.18;wall_s=15.48
+llm,llama_decode_gemma3_12b,8,cxl_a,3,3,9.7536,3.18,32,,,cores=0-7;eval_runs=31;prompt_ms=420.53;wall_s=15.47
+llm,llama_decode_gemma3_12b,8,cxl_a,3,1,0.9444,3.18,4,,,cores=0-7;eval_runs=3;prompt_ms=419.90;wall_s=6.64
+llm,llama_decode_gemma3_12b,8,cxl_a,3,2,0.9443,3.18,4,,,cores=0-7;eval_runs=3;prompt_ms=420.59;wall_s=6.64
+llm,llama_decode_gemma3_12b,8,cxl_a,3,3,0.9444,3.18,4,,,cores=0-7;eval_runs=3;prompt_ms=420.54;wall_s=6.63
+llm,llama_decode_olmoe1b7b,2,cxl_b,4,1,2.1187,14.63,32,,,cores=32-33;eval_runs=31;prompt_ms=200.07;wall_s=5.80
+llm,llama_decode_olmoe1b7b,2,cxl_b,4,2,2.1212,14.61,32,,,cores=32-33;eval_runs=31;prompt_ms=199.44;wall_s=5.75
+llm,llama_decode_olmoe1b7b,2,cxl_b,4,3,2.1166,14.65,32,,,cores=32-33;eval_runs=31;prompt_ms=199.98;wall_s=5.73
+llm,llama_decode_olmoe1b7b,2,cxl_b,4,1,0.2054,14.60,4,,,cores=32-33;eval_runs=3;prompt_ms=200.27;wall_s=3.81
+llm,llama_decode_olmoe1b7b,2,cxl_b,4,2,0.2058,14.58,4,,,cores=32-33;eval_runs=3;prompt_ms=199.48;wall_s=3.81
+llm,llama_decode_olmoe1b7b,2,cxl_b,4,3,0.2057,14.58,4,,,cores=32-33;eval_runs=3;prompt_ms=199.75;wall_s=3.81
+llm,llama_decode_olmoe1b7b,4,cxl_b,4,1,1.1701,26.49,32,,,cores=32-35;eval_runs=31;prompt_ms=108.71;wall_s=4.67
+llm,llama_decode_olmoe1b7b,4,cxl_b,4,2,1.1687,26.52,32,,,cores=32-35;eval_runs=31;prompt_ms=108.52;wall_s=4.66
+llm,llama_decode_olmoe1b7b,4,cxl_b,4,3,1.1716,26.46,32,,,cores=32-35;eval_runs=31;prompt_ms=108.79;wall_s=4.69
+llm,llama_decode_olmoe1b7b,4,cxl_b,4,1,0.1137,26.40,4,,,cores=32-35;eval_runs=3;prompt_ms=108.71;wall_s=3.58
+llm,llama_decode_olmoe1b7b,4,cxl_b,4,2,0.1138,26.37,4,,,cores=32-35;eval_runs=3;prompt_ms=109.06;wall_s=3.59
+llm,llama_decode_olmoe1b7b,4,cxl_b,4,3,0.1139,26.34,4,,,cores=32-35;eval_runs=3;prompt_ms=108.96;wall_s=3.57
+llm,llama_decode_olmoe1b7b,8,cxl_b,4,1,0.9902,31.31,32,,,cores=32-39;eval_runs=31;prompt_ms=87.29;wall_s=4.46
+llm,llama_decode_olmoe1b7b,8,cxl_b,4,2,0.9922,31.24,32,,,cores=32-39;eval_runs=31;prompt_ms=86.71;wall_s=4.45
+llm,llama_decode_olmoe1b7b,8,cxl_b,4,3,0.9821,31.56,32,,,cores=32-39;eval_runs=31;prompt_ms=90.05;wall_s=4.49
+llm,llama_decode_olmoe1b7b,8,cxl_b,4,1,0.0975,30.78,4,,,cores=32-39;eval_runs=3;prompt_ms=86.69;wall_s=3.56
+llm,llama_decode_olmoe1b7b,8,cxl_b,4,2,0.0973,30.84,4,,,cores=32-39;eval_runs=3;prompt_ms=86.73;wall_s=3.56
+llm,llama_decode_olmoe1b7b,8,cxl_b,4,3,0.0974,30.80,4,,,cores=32-39;eval_runs=3;prompt_ms=87.03;wall_s=3.56
+llm,llama_decode_phi3,2,cxl_b,4,1,6.7013,4.63,32,,,cores=32-33;eval_runs=31;prompt_ms=479.38;wall_s=8.99
+llm,llama_decode_phi3,2,cxl_b,4,2,6.7007,4.63,32,,,cores=32-33;eval_runs=31;prompt_ms=478.52;wall_s=8.96
+llm,llama_decode_phi3,2,cxl_b,4,3,6.6971,4.63,32,,,cores=32-33;eval_runs=31;prompt_ms=478.91;wall_s=8.96
+llm,llama_decode_phi3,2,cxl_b,4,1,0.6468,4.64,4,,,cores=32-33;eval_runs=3;prompt_ms=478.61;wall_s=2.89
+llm,llama_decode_phi3,2,cxl_b,4,2,0.6464,4.64,4,,,cores=32-33;eval_runs=3;prompt_ms=479.00;wall_s=2.89
+llm,llama_decode_phi3,2,cxl_b,4,3,0.6478,4.63,4,,,cores=32-33;eval_runs=3;prompt_ms=478.60;wall_s=2.90
+llm,llama_decode_phi3,4,cxl_b,4,1,3.6250,8.55,32,,,cores=32-35;eval_runs=31;prompt_ms=236.36;wall_s=5.54
+llm,llama_decode_phi3,4,cxl_b,4,2,3.6446,8.51,32,,,cores=32-35;eval_runs=31;prompt_ms=230.32;wall_s=5.52
+llm,llama_decode_phi3,4,cxl_b,4,3,3.6307,8.54,32,,,cores=32-35;eval_runs=31;prompt_ms=230.82;wall_s=5.53
+llm,llama_decode_phi3,4,cxl_b,4,1,0.3514,8.54,4,,,cores=32-35;eval_runs=3;prompt_ms=237.14;wall_s=2.27
+llm,llama_decode_phi3,4,cxl_b,4,2,0.3513,8.54,4,,,cores=32-35;eval_runs=3;prompt_ms=237.19;wall_s=2.26
+llm,llama_decode_phi3,4,cxl_b,4,3,0.3519,8.53,4,,,cores=32-35;eval_runs=3;prompt_ms=233.77;wall_s=2.24
+llm,llama_decode_phi3,8,cxl_b,4,1,3.0177,10.27,32,,,cores=32-39;eval_runs=31;prompt_ms=143.16;wall_s=4.82
+llm,llama_decode_phi3,8,cxl_b,4,2,3.0110,10.30,32,,,cores=32-39;eval_runs=31;prompt_ms=142.69;wall_s=4.81
+llm,llama_decode_phi3,8,cxl_b,4,3,3.0063,10.31,32,,,cores=32-39;eval_runs=31;prompt_ms=142.69;wall_s=4.80
+llm,llama_decode_phi3,8,cxl_b,4,1,0.2974,10.09,4,,,cores=32-39;eval_runs=3;prompt_ms=141.42;wall_s=2.05
+llm,llama_decode_phi3,8,cxl_b,4,2,0.2963,10.12,4,,,cores=32-39;eval_runs=3;prompt_ms=140.81;wall_s=2.05
+llm,llama_decode_phi3,8,cxl_b,4,3,0.2956,10.15,4,,,cores=32-39;eval_runs=3;prompt_ms=142.65;wall_s=2.07
+llm,llama_decode_gemma3_12b,2,cxl_b,4,1,20.6306,1.50,32,,,cores=32-33;eval_runs=31;prompt_ms=1390.71;wall_s=28.17
+llm,llama_decode_gemma3_12b,2,cxl_b,4,2,20.6375,1.50,32,,,cores=32-33;eval_runs=31;prompt_ms=1388.65;wall_s=28.19
+llm,llama_decode_gemma3_12b,2,cxl_b,4,3,20.6289,1.50,32,,,cores=32-33;eval_runs=31;prompt_ms=1389.53;wall_s=28.18
+llm,llama_decode_gemma3_12b,2,cxl_b,4,1,1.9951,1.50,4,,,cores=32-33;eval_runs=3;prompt_ms=1388.84;wall_s=9.50
+llm,llama_decode_gemma3_12b,2,cxl_b,4,2,2.0127,1.49,4,,,cores=32-33;eval_runs=3;prompt_ms=1455.70;wall_s=9.59
+llm,llama_decode_gemma3_12b,2,cxl_b,4,3,1.9956,1.50,4,,,cores=32-33;eval_runs=3;prompt_ms=1392.54;wall_s=9.50
+llm,llama_decode_gemma3_12b,4,cxl_b,4,1,11.2852,2.75,32,,,cores=32-35;eval_runs=31;prompt_ms=678.15;wall_s=17.80
+llm,llama_decode_gemma3_12b,4,cxl_b,4,2,11.2922,2.75,32,,,cores=32-35;eval_runs=31;prompt_ms=675.12;wall_s=17.82
+llm,llama_decode_gemma3_12b,4,cxl_b,4,3,11.3063,2.74,32,,,cores=32-35;eval_runs=31;prompt_ms=680.80;wall_s=17.87
+llm,llama_decode_gemma3_12b,4,cxl_b,4,1,1.0936,2.74,4,,,cores=32-35;eval_runs=3;prompt_ms=677.66;wall_s=7.60
+llm,llama_decode_gemma3_12b,4,cxl_b,4,2,1.0957,2.74,4,,,cores=32-35;eval_runs=3;prompt_ms=673.68;wall_s=7.57
+llm,llama_decode_gemma3_12b,4,cxl_b,4,3,1.0934,2.74,4,,,cores=32-35;eval_runs=3;prompt_ms=674.76;wall_s=7.56
+llm,llama_decode_gemma3_12b,8,cxl_b,4,1,9.7463,3.18,32,,,cores=32-39;eval_runs=31;prompt_ms=420.67;wall_s=15.94
+llm,llama_decode_gemma3_12b,8,cxl_b,4,2,9.7420,3.18,32,,,cores=32-39;eval_runs=31;prompt_ms=422.49;wall_s=15.96
+llm,llama_decode_gemma3_12b,8,cxl_b,4,3,9.7460,3.18,32,,,cores=32-39;eval_runs=31;prompt_ms=421.67;wall_s=15.98
+llm,llama_decode_gemma3_12b,8,cxl_b,4,1,0.9434,3.18,4,,,cores=32-39;eval_runs=3;prompt_ms=427.98;wall_s=7.19
+llm,llama_decode_gemma3_12b,8,cxl_b,4,2,0.9427,3.18,4,,,cores=32-39;eval_runs=3;prompt_ms=421.23;wall_s=7.14
+llm,llama_decode_gemma3_12b,8,cxl_b,4,3,0.9437,3.18,4,,,cores=32-39;eval_runs=3;prompt_ms=421.40;wall_s=7.10
+llm_cpi,llama_decode_olmoe1b7b,8,dram,0,n=10,,,32(diff 36-4),1.22,9.2,cpi_ns=0.206+-0.005;perf stat diff n36-n4;t8
+llm_cpi,llama_decode_phi3,8,dram,0,n=10,,,32(diff 36-4),1.28,7.1,cpi_ns=0.196+-0.001;perf stat diff n36-n4;t8
+llm_cpi,llama_decode_gemma3_12b,8,dram,0,n=10,,,32(diff 36-4),1.21,8.9,cpi_ns=0.206+-0.000;perf stat diff n36-n4;t8
+llm_cpi,llama_decode_olmoe1b7b,8,cxl_a,3,n=10,,,32(diff 36-4),0.55,27.9,cpi_ns=0.451+-0.002;perf stat diff n36-n4;t8
+llm_cpi,llama_decode_phi3,8,cxl_a,3,n=10,,,32(diff 36-4),0.56,22.7,cpi_ns=0.443+-0.001;perf stat diff n36-n4;t8
+llm_cpi,llama_decode_gemma3_12b,8,cxl_a,3,n=10,,,32(diff 36-4),0.53,27.9,cpi_ns=0.474+-0.000;perf stat diff n36-n4;t8
+llm_cpi,llama_decode_olmoe1b7b,8,cxl_b,4,n=10,,,32(diff 36-4),0.55,27.3,cpi_ns=0.459+-0.002;perf stat diff n36-n4;t8
+llm_cpi,llama_decode_phi3,8,cxl_b,4,n=10,,,32(diff 36-4),0.57,21.9,cpi_ns=0.440+-0.003;perf stat diff n36-n4;t8
+llm_cpi,llama_decode_gemma3_12b,8,cxl_b,4,n=10,,,32(diff 36-4),0.53,27.1,cpi_ns=0.474+-0.000;perf stat diff n36-n4;t8

@@ -1,0 +1,31 @@
+\begin{table*}[t!]
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \caption{Achieved bandwidth vs.\ spec-derived ceiling across PCIe
+  generation and flit configuration at $\times$8 lanes (GiB/s). Each cell is
+  \emph{Ceiling\,/\,Achieved\,/\,Error(\%)}\trimdel{; the bottom row is the mean
+  absolute error per configuration}.}
+  \label{tab:flit-master}
+  \begin{threeparttable}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l cccc cc@{}}
+    \toprule
+    & \multicolumn{4}{c}{Read} & \multicolumn{2}{c}{Write} \\
+    \cmidrule(lr){2-5} \cmidrule(l){6-7}
+    & 68B MDH-on & 68B MDH-off & 256B roll-on & 256B roll-off
+      & 68B (MDH on\,$=$\,off) & 256B (roll.\ on\,$=$\,off) \\
+    \midrule
+    Gen4 & \rev{12.3/12.3/-0.1} & \rev{11.0/11.0/-0.1} & \rev{12.2/12.4/+1.5} & \rev{11.0/11.0/+0.2} & \rev{11.0/11.0/-0.2} & \rev{11.0/11.0/-0.0} \\
+    Gen5 & \rev{24.6/24.5/-0.2} & \rev{22.1/22.1/-0.1} & \rev{24.4/24.8/+1.5} & \rev{21.9/21.9/+0.1} & \rev{22.1/22.0/-0.4} & \rev{22.0/22.0/-0.0} \\
+    Gen6\tnote{a} & \rev{49.1/49.0/-0.3} & \rev{44.2/44.1/-0.3} & \rev{48.9/49.6/+1.5} & \rev{43.8/43.9/+0.1} & \rev{44.2/43.9/-0.7} & \rev{44.0/44.0/-0.1} \\
+    Gen7\tnote{a} & \rev{98.2/97.6/-0.7} & \rev{88.4/87.8/-0.7} & \rev{97.8/99.1/+1.4} & \rev{87.7/87.7/-0.0} & \rev{88.4/87.0/-1.5} & \rev{88.0/87.8/-0.3} \\
+    \midrule
+    Avg.\ $|$Error$|$ (\%) & \rev{0.3} & \rev{0.3} & \rev{1.5} & \rev{0.1} & \rev{0.7} & \rev{0.1} \\
+    \bottomrule
+  \end{tabular*}
+  \begin{tablenotes}\scriptsize
+    \item[a] 68B lacks FEC and is not standards-valid at PCIe~6.0/7.0 (PAM4);
+    68B cells at Gen6/7 are hypothetical extrapolations.
+  \end{tablenotes}
+  \end{threeparttable}
+\end{table*}

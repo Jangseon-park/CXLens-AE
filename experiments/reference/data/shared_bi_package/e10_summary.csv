@@ -1,0 +1,13 @@
+workload,scheme,total_snoops,h0_device_sent,h0_read_lat_ns,h0_write_lat_ns,sel_data_granted,sel_inv_forced
+kmeans,inv,351397,294350,1420,11405,,
+kmeans,data,351350,262043,1381,11392,,
+kmeans,selective,351276,262069,1413,11387,73021,235
+ycsb_c,inv,240492,392388,204,374,,
+ycsb_c,data,376203,388805,204,485,,
+ycsb_c,selective,242498,392387,203,375,2033,141599
+ycsb_b,inv,266314,432673,188,316,,
+ycsb_b,data,422731,427872,186,407,,
+ycsb_b,selective,268447,430594,186,317,10363,161250
+ycsb_a,inv,558081,628099,218,333,,
+ycsb_a,data,797096,610521,212,411,,
+ycsb_a,selective,567473,622405,216,335,34855,265200

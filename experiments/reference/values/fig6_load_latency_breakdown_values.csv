@@ -1,0 +1,9 @@
+device,config,flit,knob,threads,bw_gib,e2e_lat_ns,s2m_avg_DRS,Host Residual,CXL Ctrl Host Down,CXL Ctrl Host Up,Switch Stay,Network Link,CXL Ctrl Dev Down,CXL Ctrl Dev Up,Memory Queue,Memory Access
+cxl_b,K1,68B,mdh_enabled=true,20,24.52,1835.82,0.89,411.53,38.69,1.01,0.0,14.26,12.74,834.75,496.07,26.78
+cxl_b,K2,68B,mdh_enabled=false,20,22.07,2039.84,0.8,443.81,41.08,1.01,0.0,15.97,7.85,936.53,569.82,23.76
+cxl_b,K3,256B,rollover_enabled=true (= R11),20,23.69,1900.17,3.23,773.57,30.3,1.01,0.0,31.15,13.41,855.29,166.41,29.01
+cxl_b,K4,256B,rollover_enabled=false,20,22.0,2046.11,3.0,797.9,32.1,1.01,0.0,33.07,10.8,930.78,213.18,27.27
+cxl_a,K1,68B,mdh_enabled=true,20,24.52,1835.14,0.89,556.08,38.92,1.01,0.0,12.15,1.36,1080.25,114.98,30.39
+cxl_a,K2,68B,mdh_enabled=false,20,22.07,2039.17,0.8,603.82,41.27,1.01,0.0,15.15,0.63,1158.59,190.8,27.91
+cxl_a,K3,256B,rollover_enabled=true (= R11),20,23.69,1899.42,3.23,923.03,30.48,1.01,0.0,31.46,2.66,764.49,113.9,32.39
+cxl_a,K4,256B,rollover_enabled=false,20,22.0,2045.43,3.0,958.75,32.25,1.01,0.0,31.44,2.23,876.92,112.15,30.66

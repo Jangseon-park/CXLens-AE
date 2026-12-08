@@ -1,0 +1,8 @@
+[submodule "simulator"]
+	path = simulator
+	url = https://github.com/Jangseon-park/CXLens.git
+	branch = main
+[submodule "experiments/fig1_simulator-comparison/simulator-fig1"]
+	path = experiments/fig1_simulator-comparison/simulator-fig1
+	url = https://github.com/Jangseon-park/CXLens.git
+	branch = fig1

@@ -1,0 +1,13 @@
+workload,model,scheme,exec_ms,vs_inv_pct
+kmeans,R,inv,1021,+0.0
+kmeans,R,data,1000,-2.1
+kmeans,R,sel,1017,-0.4
+ycsb_c,RW,inv,318,+0.0
+ycsb_c,RW,data,344,+8.2
+ycsb_c,RW,sel,317,-0.2
+ycsb_b,RW,inv,346,+0.0
+ycsb_b,RW,data,373,+7.8
+ycsb_b,RW,sel,344,-0.5
+ycsb_a,RW,inv,520,+0.0
+ycsb_a,RW,data,557,+7.1
+ycsb_a,RW,sel,519,-0.3

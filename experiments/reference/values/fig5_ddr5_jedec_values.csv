@@ -1,0 +1,4 @@
+metric,avg,avg_abs,max_abs
+row_hit_err_pct,2.675,2.675,2.85
+row_miss_err_pct,0.367,0.367,0.535
+throughput_err_pct,-0.085,1.434,3.46

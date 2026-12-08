@@ -1,0 +1,24 @@
+\begin{table*}[t]
+  \centering
+  \footnotesize % 10/12: was small (page fit, no content change)
+  \setlength{\tabcolsep}{5pt}
+  \caption{Static BISnpData and \emph{BISmart} on real-workload traces (3~hosts).
+  Data/Sel.\ are \% change from static BISnpInv; Inv is its absolute snoop count.}
+  \label{tab:bi-workloads}
+  \begin{threeparttable}
+  \begin{tabular}{@{}l l r rr rr rr c@{}}
+    \toprule
+    & & \multicolumn{3}{c}{BI snoops} & \multicolumn{2}{c}{Owner fetches (vs.\ Inv)}
+       & \multicolumn{2}{c}{Write lat.\ (vs.\ Inv)} & BISmart \\
+    \cmidrule(lr){3-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+    Workload & Sharing & Inv & Data & Sel.\ & Data & Sel.\ & Data & Sel.\
+       & Data\,/\,Inv grants \\
+    \midrule
+    kmeans & single-writer P--C & \aenew{351k} & +0\% & +0\% & \aenew{-11.0\%} & \aenew{-11.0\%} & \aenew{+0\%} & \aenew{+0\%} & \aenew{73,021 / 235} \\
+    ycsb\_c & lock-mediated & \aenew{240k} & \aenew{+56\%} & +1\% & \aenew{-0.9\%} & \aenew{-0.0\%} & \aenew{+30\%} & +0\% & \aenew{2,033 / 141,599} \\
+    ycsb\_b & lock-mediated & \aenew{266k} & \aenew{+59\%} & +1\% & \aenew{-1.1\%} & -0.5\% & \aenew{+29\%} & +0\% & \aenew{10,363 / 161,250} \\
+    ycsb\_a & lock-mediated & \aenew{558k} & \aenew{+43\%} & +2\% & \aenew{-2.8\%} & -0.9\% & +23\% & +1\% & \aenew{34,855 / 265,200} \\
+    \bottomrule
+  \end{tabular}
+  \end{threeparttable}
+\end{table*}

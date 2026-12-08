@@ -1,0 +1,23 @@
+\begin{table}[t]
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \caption{Snoop-filter capacity sweep (kmeans, ycsb\_c): BISnpInv vs.\ BISnpData at each SF capacity.}
+  \label{tab:bi-sf-sweep}
+  \begin{tabular}{@{}l c rr rr r@{}}
+    \toprule
+    & SF & \multicolumn{2}{c}{Total snoops} & \multicolumn{2}{c}{Evict.\ BISnp}
+       & Fetches \\
+    \cmidrule(lr){3-4} \cmidrule(lr){5-6}
+    Workload & cap.\ & Inv & Data & Inv & Data & Data vs.\ Inv \\
+    \midrule
+    kmeans & $\infty$ & \aenew{351k} & \aenew{351k} & 0 & 0 & \aenew{-11.0\%} \\
+      & 128k & \aenew{366k} & \aenew{366k} & \aenew{11,101} & \aenew{11,171} & \aenew{-11.0\%} \\
+      & 64k & \aenew{535k} & \aenew{539k} & \aenew{158,442} & \aenew{157,258} & \aenew{-11.0\%} \\
+    \midrule
+    ycsb\_c & $\infty$ & \aenew{240k} & \aenew{376k} & 0 & 0 & \aenew{-0.9\%} \\
+      & 128k & \aenew{568k} & 701k & \aenew{276,104} & \aenew{276,097} & \aenew{-0.9\%} \\
+      & 64k & \aenew{647k} & \aenew{778k} & \aenew{369,984} & \aenew{369,979} & \aenew{-0.9\%} \\
+    \bottomrule
+  \end{tabular}
+\end{table}

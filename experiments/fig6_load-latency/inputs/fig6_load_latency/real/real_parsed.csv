@@ -1,0 +1,25 @@
+# CPU-G real device, tool: in-house bench (10 BW threads MIXED_SEQ + pointer-chase LOAD probe RANDOM_PC_LAT)
+# units: bw = GiB/s (binary, converted from MiB/s logs), lat = ns (loaded read probe)
+vendor,read_ratio,total_bw_gibs,probe_lat_ns,read_bw_gibs,write_bw_gibs
+cxl_b,0.0,20.32,721,0.00,20.32
+cxl_b,0.1,22.06,577,2.21,19.86
+cxl_b,0.2,23.72,502,4.74,18.98
+cxl_b,0.3,24.87,530,7.46,17.41
+cxl_b,0.4,25.85,556,10.34,15.51
+cxl_b,0.5,27.01,609,13.51,13.51
+cxl_b,0.6,27.10,548,16.26,10.84
+cxl_b,0.7,27.58,544,19.31,8.28
+cxl_b,0.8,26.01,572,20.81,5.20
+cxl_b,0.9,24.17,601,21.75,2.42
+cxl_b,1.0,22.60,640,22.60,0.00
+cxl_a,0.0,22.08,595,0.00,22.09
+cxl_a,0.1,23.90,569,2.39,21.52
+cxl_a,0.2,26.09,502,5.22,20.87
+cxl_a,0.3,28.78,469,8.64,20.15
+cxl_a,0.4,32.09,463,12.84,19.25
+cxl_a,0.5,32.85,496,16.43,16.43
+cxl_a,0.6,30.13,471,18.08,12.05
+cxl_a,0.7,27.82,476,19.48,8.35
+cxl_a,0.8,25.76,482,20.61,5.15
+cxl_a,0.9,23.93,496,21.54,2.39
+cxl_a,1.0,22.63,541,22.63,0.00

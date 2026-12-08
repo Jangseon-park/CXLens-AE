@@ -1,0 +1,121 @@
+device,threads,field,f8_K3,r11,equal
+cxl_b,1,bw_meter,1.073776,1.073776,1
+cxl_b,1,e2e_lat_ns,284.302,284.302,1
+cxl_b,1,Host Residual,60.002196,60.002196,1
+cxl_b,1,Network Link,19.119016,19.119016,1
+cxl_b,1,CXL Ctrl Host Down,31.011999,31.011999,1
+cxl_b,1,CXL Ctrl Host Up,1.010004,1.010004,1
+cxl_b,1,Switch Stay,0.0,0.0,1
+cxl_b,1,CXL Ctrl Dev Down,0.006,0.006,1
+cxl_b,1,CXL Ctrl Dev Up,0.006,0.006,1
+cxl_b,1,Memory Queue,154.006,154.006,1
+cxl_b,1,Memory Access,19.141286,19.141286,1
+cxl_b,1,Total,284.302501,284.302501,1
+cxl_b,1,s2m_avg_DRS,1.0,1.0,1
+cxl_b,1,s2m_avg_slots,5.02,5.02,1
+cxl_b,1,s2m_packs,59769,59769,1
+cxl_b,1,total_ticks_ps,3576164526,3576164526,1
+cxl_b,1,invariant,0.999999,0.999999,1
+cxl_b,1,violating_pct,0.0,0.0,1
+cxl_b,1,instructions,60000,60000,1
+cxl_b,1,recv_total,60000,60000,1
+cxl_b,10,bw_meter,25.436975,25.436975,1
+cxl_b,10,e2e_lat_ns,903.857,903.857,1
+cxl_b,10,Host Residual,662.834759,662.834759,1
+cxl_b,10,Network Link,28.139563,28.139563,1
+cxl_b,10,CXL Ctrl Host Down,27.822555,27.822555,1
+cxl_b,10,CXL Ctrl Host Up,1.011213,1.011213,1
+cxl_b,10,Switch Stay,0.0,0.0,1
+cxl_b,10,CXL Ctrl Dev Down,2.590178,2.590178,1
+cxl_b,10,CXL Ctrl Dev Up,0.006,0.006,1
+cxl_b,10,Memory Queue,156.085418,156.085418,1
+cxl_b,10,Memory Access,25.367521,25.367521,1
+cxl_b,10,Total,903.857208,903.857208,1
+cxl_b,10,s2m_avg_DRS,3.23,3.23,1
+cxl_b,10,s2m_avg_slots,16.15,16.15,1
+cxl_b,10,s2m_packs,18574,18574,1
+cxl_b,10,total_ticks_ps,150961344,150961344,1
+cxl_b,10,invariant,0.999886,0.999886,1
+cxl_b,10,violating_pct,0.0,0.0,1
+cxl_b,10,instructions,60000,60000,1
+cxl_b,10,recv_total,60000,60000,1
+cxl_b,20,bw_meter,25.436975,25.436975,1
+cxl_b,20,e2e_lat_ns,1900.167,1900.167,1
+cxl_b,20,Host Residual,773.57361,773.57361,1
+cxl_b,20,Network Link,31.153716,31.153716,1
+cxl_b,20,CXL Ctrl Host Down,30.304034,30.304034,1
+cxl_b,20,CXL Ctrl Host Up,1.011213,1.011213,1
+cxl_b,20,Switch Stay,0.0,0.0,1
+cxl_b,20,CXL Ctrl Dev Down,13.407652,13.407652,1
+cxl_b,20,CXL Ctrl Dev Up,855.29335,855.29335,1
+cxl_b,20,Memory Queue,166.413089,166.413089,1
+cxl_b,20,Memory Access,29.011016,29.011016,1
+cxl_b,20,Total,1900.167679,1900.167679,1
+cxl_b,20,s2m_avg_DRS,3.23,3.23,1
+cxl_b,20,s2m_avg_slots,16.15,16.15,1
+cxl_b,20,s2m_packs,18574,18574,1
+cxl_b,20,total_ticks_ps,150961344,150961344,1
+cxl_b,20,invariant,0.999946,0.999946,1
+cxl_b,20,violating_pct,0.0,0.0,1
+cxl_b,20,instructions,60000,60000,1
+cxl_b,20,recv_total,60000,60000,1
+cxl_a,1,bw_meter,1.073776,1.073776,1
+cxl_a,1,e2e_lat_ns,239.619,239.619,1
+cxl_a,1,Host Residual,60.016609,60.016609,1
+cxl_a,1,Network Link,21.716,21.716,1
+cxl_a,1,CXL Ctrl Host Down,31.011999,31.011999,1
+cxl_a,1,CXL Ctrl Host Up,1.010003,1.010003,1
+cxl_a,1,Switch Stay,0.0,0.0,1
+cxl_a,1,CXL Ctrl Dev Down,0.006,0.006,1
+cxl_a,1,CXL Ctrl Dev Up,0.006,0.006,1
+cxl_a,1,Memory Queue,104.006,104.006,1
+cxl_a,1,Memory Access,21.84696,21.84696,1
+cxl_a,1,Total,239.619571,239.619571,1
+cxl_a,1,s2m_avg_DRS,1.0,1.0,1
+cxl_a,1,s2m_avg_slots,5.02,5.02,1
+cxl_a,1,s2m_packs,59798,59798,1
+cxl_a,1,total_ticks_ps,3576164295,3576164295,1
+cxl_a,1,invariant,0.999999,0.999999,1
+cxl_a,1,violating_pct,0.0,0.0,1
+cxl_a,1,instructions,60000,60000,1
+cxl_a,1,recv_total,60000,60000,1
+cxl_a,10,bw_meter,25.438329,25.438329,1
+cxl_a,10,e2e_lat_ns,903.548,903.548,1
+cxl_a,10,Host Residual,710.940879,710.940879,1
+cxl_a,10,Network Link,31.283904,31.283904,1
+cxl_a,10,CXL Ctrl Host Down,27.883304,27.883304,1
+cxl_a,10,CXL Ctrl Host Up,1.011213,1.011213,1
+cxl_a,10,Switch Stay,0.0,0.0,1
+cxl_a,10,CXL Ctrl Dev Down,1.37225,1.37225,1
+cxl_a,10,CXL Ctrl Dev Up,0.006,0.006,1
+cxl_a,10,Memory Queue,104.541843,104.541843,1
+cxl_a,10,Memory Access,26.509488,26.509488,1
+cxl_a,10,Total,903.548881,903.548881,1
+cxl_a,10,s2m_avg_DRS,3.23,3.23,1
+cxl_a,10,s2m_avg_slots,16.15,16.15,1
+cxl_a,10,s2m_packs,18573,18573,1
+cxl_a,10,total_ticks_ps,150953311,150953311,1
+cxl_a,10,invariant,0.999886,0.999886,1
+cxl_a,10,violating_pct,0.0,0.0,1
+cxl_a,10,instructions,60000,60000,1
+cxl_a,10,recv_total,60000,60000,1
+cxl_a,20,bw_meter,25.438329,25.438329,1
+cxl_a,20,e2e_lat_ns,1899.424,1899.424,1
+cxl_a,20,Host Residual,923.031671,923.031671,1
+cxl_a,20,Network Link,31.462026,31.462026,1
+cxl_a,20,CXL Ctrl Host Down,30.483675,30.483675,1
+cxl_a,20,CXL Ctrl Host Up,1.011213,1.011213,1
+cxl_a,20,Switch Stay,0.0,0.0,1
+cxl_a,20,CXL Ctrl Dev Down,2.655174,2.655174,1
+cxl_a,20,CXL Ctrl Dev Up,764.49075,764.49075,1
+cxl_a,20,Memory Queue,113.897124,113.897124,1
+cxl_a,20,Memory Access,32.393037,32.393037,1
+cxl_a,20,Total,1899.42467,1899.42467,1
+cxl_a,20,s2m_avg_DRS,3.23,3.23,1
+cxl_a,20,s2m_avg_slots,16.15,16.15,1
+cxl_a,20,s2m_packs,18573,18573,1
+cxl_a,20,total_ticks_ps,150953311,150953311,1
+cxl_a,20,invariant,0.999946,0.999946,1
+cxl_a,20,violating_pct,0.0,0.0,1
+cxl_a,20,instructions,60000,60000,1
+cxl_a,20,recv_total,60000,60000,1

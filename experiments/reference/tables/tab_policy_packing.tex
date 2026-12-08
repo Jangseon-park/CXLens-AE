@@ -1,0 +1,19 @@
+\begin{table}[tbp]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{\rev{Simulated mixed read/write bandwidth and S2M flit slot utilization under three memory-controller scheduling policies.}}
+  \label{tab:val-policy-packing}
+  \begin{tabular}{@{}l ccc ccc@{}}
+    \toprule
+    & \multicolumn{3}{c}{CXL-A} & \multicolumn{3}{c}{CXL-B} \\
+    \cmidrule(lr){2-4} \cmidrule(l){5-7}
+    Policy & BW & Slot & vs. & BW & Slot & vs. \\
+           & (GiB/s) & util.\,(\%) & FR-FCFS & (GiB/s) & util.\,(\%) & FR-FCFS \\
+    \midrule
+    FR-FCFS & \aenew{22.2} & \aenew{49} & \rev{1.00$\times$} & \aenew{13.9} & \aenew{31} & \rev{1.00$\times$} \\
+    Watermark & \aenew{28.5} & \aenew{63} & \aenew{1.28$\times$} & \aenew{17.6} & \aenew{39} & \aenew{1.27$\times$} \\
+    Count-based & \aenew{33.4} & \aenew{74} & \aenew{1.50$\times$} & \aenew{23.3} & \aenew{52} & \aenew{1.68$\times$} \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,22 @@
+\begin{table*}[tbp]
+  \centering
+  \footnotesize % 10/12: was small (page fit, no content change)
+  \setlength{\tabcolsep}{3pt}
+  \caption{Validation platforms\trimdel{. \projectname{} is validated against CXL\,2.0 Type~3 devices on multiple hosts spanning}\trim{:} direct-attach\revdel{ and}\rev{,} MH-SLD\rev{, and switched} topologies\rev{; \swcxl{} is a commercial CXL~2.0 memory-pooling chassis in which a CXL switch connects the hosts to CXL memory-expander cards}.\trimdel{ All hosts run a customized Linux kernel with devdax bindings.}}
+  \label{tab:validation:platforms}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l l c l l l r@{}}
+    \toprule
+    Host & CPU & CXL & DRAM & Kernel & CXL device & devdax \\
+    \midrule
+    \msHostA{}  & EPYC 9825 (1$\times$144)  & 2.0 & 12$\times$64\,GB DDR5-6400 & 6.8.0   & \msmhcxl{}                  & 269/256/243\,GiB \\
+    \msHostB{}  & EPYC 9755 (1$\times$128)  & 2.0 & 12$\times$64\,GB DDR5-5600 & 6.8.0   & \msmhcxl{}                  & 269/256/243\,GiB \\
+    \sgHostC{}  & EPYC 9254 (1$\times$24)   & 1.1 & 8$\times$32\,GB DDR5-5600  & 6.17.0  & \mh_bmhcxl{}             & 754\,GiB         \\
+    \sgHostD{}  & EPYC 9534 (1$\times$64)   & 1.1 & 8$\times$32\,GB DDR5-4800  & 6.17.0  & \mh_bmhcxl{}             & 754\,GiB         \\
+    \sksHostE{} & Xeon Gold 6530 (2$\times$32) & 1.1 & 16$\times$32\,GB DDR5-5600 & 6.6.0 & \skmhcxl{}                  & 128\,GiB     \\
+    \sksHostF{} & Xeon Gold 6530 (2$\times$32) & 1.1 & 16$\times$32\,GB DDR5-5600 & 6.6.0 & \skmhcxl{}                  & 128\,GiB     \\
+    \titan{}    & Xeon Gold 6530 (2$\times$32) & 1.1 & 4$\times$32\,GB DDR5-4800  & 6.12.19 & \cxl_acxl{}, \cxl_bcxl{} & --             \\
+    \rev{\swcxlHostH{}} & \rev{Xeon 6760P (2$\times$64)} & \rev{2.0} & \rev{2$\times$16\,GB DDR5-6400} & \rev{6.16.0} & \rev{\swcxl{}} & \rev{128\,GiB} \\
+    \rev{\swcxlHostI{}} & \rev{Xeon 6760P (2$\times$64)} & \rev{2.0} & \rev{2$\times$16\,GB DDR5-6400} & \rev{6.8.0}  & \rev{\swcxl{}} & \rev{128\,GiB} \\
+    \bottomrule
+  \end{tabular*}
+\end{table*}

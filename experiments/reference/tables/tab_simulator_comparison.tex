@@ -1,0 +1,65 @@
+\begin{table*}[tbp]
+\centering
+\caption{Quantitative comparison of CXL memory simulators.
+HW reference: CXL-A (DDR5-4800 2ch, idle read latency 240\,ns, peak BW $\sim$25.8\,GiB/s).
+\CheckY\,=\,supported, \PartP\,=\,partial, \CrossN\,=\,not supported.}
+\label{tab:simulator-comparison}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.0} % T-A trim (was 1.05)
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l ccccc@{}}
+\toprule
+& \textbf{\projectname{} (ours)}
+& \textbf{\delc{CXL-DMSim}\add{Cohet}}~\cite{cohet,cxl-dmsim}
+& \textbf{gem5-CXL}~\cite{gem5-cxl}
+& \textbf{TSim4CXL}~\cite{tsim4cxl}
+& \add{\textbf{vCXLGen}~\cite{vcxlgen}} \\
+\midrule
+\rowcolor{gray!8}
+\multicolumn{6}{@{}l}{\textbf{CXL Protocol Fidelity}} \\
+\delc{256\,B flit}\add{Flit} packing / slot format
+  & \CheckY~(68\,B+256\,B)  & \CrossN & \CrossN & \PartP~(68\,B) & \add{\CrossN} \\
+CXL.mem sub-channels (M2S/S2M)
+  & \CheckY~\delc{(Req,RwD,DRS,NDR)}\add{(all six, incl.\ BISnp/BIRsp)} & \PartP~(tag) & \CrossN & \PartP~(NDR/DRS) & \add{\PartP~(BISnp/BIRsp)} \\
+Credit-based flow control
+  & \CheckY~(per sub-channels)   & \CrossN & \CrossN & \CrossN & \add{\CrossN} \\
+Transaction + Link layer
+  & \CheckY             & \CrossN & \CrossN & \CrossN & \add{\CrossN~(fixed delay)} \\
+Full-duplex / HOL-free
+  & \CheckY             & \CrossN & \CrossN & \PartP & \add{\CrossN} \\
+\midrule
+\rowcolor{gray!8}
+\multicolumn{6}{@{}l}{\textbf{Link \& Functional Coverage}} \\
+PCIe Gen\delc{5/6/7}\add{4/5/6/7} serialization BW
+  & \CheckY~\luyi{what is flit-rate here?} \js{I mean we are considering flit packing effect that reduce effective bw of PCIe} \luyi{I think probably we don't need to mention this at this point.}& \CrossN & \CrossN & \PartP & \add{\CrossN} \\
+Read / Write / Mixed
+  & \CheckY\,/\,\CheckY\,/\,\CheckY
+  & \CheckY\,/\,\CheckY\,/\,\CheckY
+  & \CheckY\,/\,\CrossN\,/\,\CrossN
+  & \CheckY\,/\,\CheckY\,/\,\PartP
+  & \add{\CheckY\,/\,\PartP$^\S$\,/\,\PartP} \\
+Multi-device fabric (switch, FAM)
+  & \CheckY             & \CrossN & \CrossN & \CrossN & \add{\CrossN} \\
+\midrule
+\rowcolor{gray!8}
+\multicolumn{6}{@{}l}{\textbf{Validation Accuracy (vs Real HW)}} \\
+Idle read latency (Err)
+  & \revdel{\textbf{251\,ns (4.6\%)}}\rev{\textbf{240\,ns (0.2\%)}}  & \delc{200\,ns (16.7\%)}\add{198\,ns (17.4\%)} & 468\,ns (95.0\%) & N/A$^\dagger$ & \add{139\,ns$^\ddagger$ (41.9\%)} \\
+Peak read BW (Err)
+  & \revdel{\textbf{25.6\,GiB/s (0.8\%)}}\rev{\textbf{24.5\,GiB/s$^\P$ (5.0\%)}} & 30.0\,GiB/s$^*$ (16.3\%) & 1.3\,GiB/s (95.0\%) & N/A$^\dagger$ & \add{4.8\,GiB/s$^\ddagger$ (81.4\%)} \\
+BW--latency knee reproduction
+  & \CheckY             & \CrossN & \CrossN & \CrossN & \add{\CrossN} \\
+\midrule
+\rowcolor{gray!8}
+\multicolumn{6}{@{}l}{\textbf{Simulation Speed}} \\
+Trace-driven standalone (req/s)
+& \aenew{\textbf{49,261}}      & {--}    & {--}    & 282 & \add{{--}} \\  % AE 12/07: re-measured with the AE source (0.0203 s per 1K requests)
+gem5 integration (req/s)
+& \aenew{2,201}        & 5,780   & 5,376   & {--} & \add{1,799} \\  % AE 12/08: CXLens inside gem5 re-measured with the AE source (0.4543 s per 1K requests at 1 GiB/s; was 2,294)
+\bottomrule
+\end{tabular}%
+}
+
+{\small $^*$No PCIe BW cap. \; $^\dagger$Single-outstanding blocking I/O. \; \add{$^\ddagger$Single injector at zero added link delay (best case). \; $^\S$RFO write-allocate (write path $=$ read).}\rev{ \; $^\P$Read throughput at PCIe~5.0\,$\times$8 with 68\,B flits and MDH (Table~\ref{tab:flit-master}).} \; Err\,=\,$|sim{-}real|/real$.}
+\end{table*}

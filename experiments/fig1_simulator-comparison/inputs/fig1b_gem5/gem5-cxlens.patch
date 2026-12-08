@@ -1,0 +1,1204 @@
+diff --git a/configs/common/Options.py b/configs/common/Options.py
+index 1e65262..f18fec9 100644
+--- a/configs/common/Options.py
++++ b/configs/common/Options.py
+@@ -239,6 +239,12 @@ def addNoISAOptions(parser):
+         "Direct parameters of the root object are not accessible, "
+         "only parameters of its children.",
+     )
++    parser.add_argument(
++        "--cxl-u-config-path",
++        type=str,
++        dest="cxl_u_config_path",
++        help="CXL_Universal config dir path",
++    )
+ 
+ 
+ # Add common options that assume a non-NULL ISA.
+diff --git a/configs/example/cxlens_tgen.cfg b/configs/example/cxlens_tgen.cfg
+new file mode 100644
+index 0000000..996a3bc
+--- /dev/null
++++ b/configs/example/cxlens_tgen.cfg
+@@ -0,0 +1,6 @@
++# Read-only LINEAR traffic, 64B, period=30000 ticks (~2 GiB/s)
++STATE 0 100 IDLE
++STATE 1 50000000 LINEAR 100 0 4294967296 64 30000 30000 0
++INIT 0
++TRANSITION 0 1 1
++TRANSITION 1 0 1
+diff --git a/configs/example/cxlens_tgen_test.py b/configs/example/cxlens_tgen_test.py
+new file mode 100644
+index 0000000..2b8b515
+--- /dev/null
++++ b/configs/example/cxlens_tgen_test.py
+@@ -0,0 +1,55 @@
++"""CXLens TrafficGen test in SE mode.
++
++TrafficGen → SystemXBar → CXLUniversal (host_bridge → RC → CXL device)
++
++Usage:
++  ./build/X86/gem5.opt configs/example/cxlens_tgen_test.py \
++      --tgen-cfg configs/example/cxlens_tgen.cfg \
++      --cxl-config cxl_b_for_gem5.yaml
++"""
++
++import argparse
++
++import m5
++from m5.objects import *
++
++parser = argparse.ArgumentParser()
++parser.add_argument("--tgen-cfg", required=True)
++parser.add_argument(
++    "--cxl-config",
++    default="cxl_b_for_gem5.yaml",
++)
++parser.add_argument("--cxl-result", default="ext/cxl_u/cxl_u/result")
++parser.add_argument("--mem-size", default="4GB")
++parser.add_argument("--sim-ticks", type=int, default=100000000)
++args = parser.parse_args()
++
++system = System()
++system.clk_domain = SrcClockDomain(
++    clock="2.4GHz", voltage_domain=VoltageDomain(voltage="1V")
++)
++system.mem_mode = "timing"
++
++# CXL memory range
++cxl_range = AddrRange(start=0, size=args.mem_size)
++system.mem_ranges = [cxl_range]
++
++# Crossbar (large routing table for high-BW CXL workloads)
++system.membus = SystemXBar(width=64, max_routing_table_size=65536)
++
++# CXLUniversal as memory backend
++system.cxl_mem = CXLUniversal(
++    range=cxl_range, configFile=args.cxl_config, filePath=args.cxl_result
++)
++system.membus.mem_side_ports = system.cxl_mem.port
++
++# TrafficGen
++system.tgen = TrafficGen(config_file=args.tgen_cfg)
++system.tgen.port = system.membus.cpu_side_ports
++
++system.system_port = system.membus.cpu_side_ports
++
++root = Root(full_system=False, system=system)
++m5.instantiate()
++exit_event = m5.simulate(args.sim_ticks)
++print(f"Exiting @ tick {m5.curTick()} because {exit_event.getCause()}")
+diff --git a/configs/example/cxlens_tgen_write.cfg b/configs/example/cxlens_tgen_write.cfg
+new file mode 100644
+index 0000000..b53006e
+--- /dev/null
++++ b/configs/example/cxlens_tgen_write.cfg
+@@ -0,0 +1,6 @@
++# Write-only, 64B, period=30000 ticks
++STATE 0 100 IDLE
++STATE 1 50000000 LINEAR 0 0 4294967296 64 30000 30000 0
++INIT 0
++TRANSITION 0 1 1
++TRANSITION 1 0 1
+diff --git a/ext/cxl_u/SConscript b/ext/cxl_u/SConscript
+new file mode 100644
+index 0000000..33c77dc
+--- /dev/null
++++ b/ext/cxl_u/SConscript
+@@ -0,0 +1,86 @@
++# -*- mode:python -*-
++
++import os
++import glob
++
++Import('env')
++
++# The wrapper of the simulator is built for gem5 (not for its stand-alone mock-up) with a queue of 512 flits.
++# Set on the main environment: src/mem/cxluniversal.cc includes the wrapper header as well.
++env.Append(CPPDEFINES=['TEST_MODE=0', 'CXLU_WRAPPER_MAX_QUEUE=512'])
++
++print(">>> CXL_U SConscript: checking path:", Dir('.').srcnode().abspath + '/cxl_u')
++if not os.path.exists(Dir('.').srcnode().abspath + '/cxl_u'):
++    print(">>> CXL_U: path NOT found, disabling")
++    env['HAVE_CXLUNIVERSAL'] = False
++    Return()
++
++print(">>> CXL_U: FOUND, enabling")
++env['HAVE_CXLUNIVERSAL'] = True
++
++# Add CXLens wrapper files
++cxl_u_code_files = []
++
++def add_cxl_u_code_file(filename):
++    cxl_u_code_files.append(File(filename))
++
++# Add only CXLens core files (excluding wrapper files in cxl_u/src/)
++## recursively add all files in cxl_u/src/core/cpp only
++base_path = Dir('.').srcnode().abspath
++cpp_path = os.path.join(base_path, 'cxl_u/src/core/cpp')
++
++for root, dirs, files in os.walk(cpp_path):
++    for file in files:
++        if file.endswith('.cpp'):
++            full_path = os.path.join(root, file)
++            # Convert absolute path back to relative path from base_path
++            rel_path = os.path.relpath(full_path, base_path)
++            add_cxl_u_code_file(rel_path)
++
++
++cxl_u_env = env.Clone()
++cxl_u_env.Append(CPPPATH = Dir('../../src/'))
++# CXLens include roots - use source directory paths
++source_base = Dir('.').srcnode().abspath
++include_dirs = [
++    Dir(source_base + '/cxl_u/src/core'),           # for <core/...> includes
++    Dir(source_base + '/cxl_u/src/core/header')     # for <header/...> includes
++]
++cxl_u_env.Append(CPPPATH = include_dirs)
++
++# Add built-in yaml-cpp dependency
++yaml_cpp_builtin_path = Dir('.').srcnode().abspath + '/cxl_u/extern/yaml-cpp'
++cxl_u_env.Append(CPPPATH = [yaml_cpp_builtin_path + '/include'])
++
++# Add yaml-cpp source files to build
++yaml_cpp_src_path = yaml_cpp_builtin_path + '/src'
++for root, dirs, files in os.walk(yaml_cpp_src_path):
++    for file in files:
++        if file.endswith('.cpp'):
++            full_path = os.path.join(root, file)
++            # Convert absolute path back to relative path from ext/cxl_u/
++            rel_path = os.path.relpath(full_path, Dir('.').srcnode().abspath)
++            add_cxl_u_code_file(rel_path)
++
++cxl_u_env.Append(CXXFLAGS=['-std=c++17'])
++cxl_u_env.Append(CCFLAGS=['-Wno-error=deprecated-copy',
++                         '-Wno-error=address-of-packed-member',
++                         '-Wno-error=redundant-move',
++                         '-Wno-error=array-bounds',
++                         '-Wno-error=reorder',
++                         '-Wno-error=unused-variable'])
++
++# Build wrapper only (no external library)
++if cxl_u_code_files:
++    # Build the wrapper object(s) as static objects
++    wrapper_objs = [cxl_u_env.StaticObject(f) for f in cxl_u_code_files]
++
++    # Create static library from wrapper/bridge
++    cxl_u_env.StaticLibrary('cxl_u', wrapper_objs)
++
++    # Add library paths and libraries
++    env.Prepend(CPPPATH = [Dir('.'), Dir('cxl_u/src/core')])
++    env.Append(LIBS = ['cxl_u'])
++    env.Prepend(LIBPATH = [Dir('.')])
++
++    # Note: yaml-cpp is now built into libcxl_u.a, no separate linking needed
+diff --git a/src/cpu/o3/BaseO3CPU.py b/src/cpu/o3/BaseO3CPU.py
+index 79151ad..dd65b0b 100644
+--- a/src/cpu/o3/BaseO3CPU.py
++++ b/src/cpu/o3/BaseO3CPU.py
+@@ -217,3 +217,10 @@ class BaseO3CPU(BaseCPU):
+     recvRespBufferSize = Param.Unsigned(
+         64, "Maximum number of receive response bytes per cycle"
+     )
++
++    # Additional stall cycles injected when a page fault occurs
++    # Default: ~10 microseconds at 3 GHz ≈ 30,000 cycles
++    page_fault_latency = Param.Cycles(
++        30000,
++        "Additional stall cycles to wait after a page fault (~10us @ 3GHz)",
++    )
+diff --git a/src/cpu/o3/commit.cc b/src/cpu/o3/commit.cc
+index 7fce881..1ef7831 100644
+--- a/src/cpu/o3/commit.cc
++++ b/src/cpu/o3/commit.cc
+@@ -451,22 +451,50 @@ Commit::generateTrapEvent(ThreadID tid, Fault inst_fault)
+         [this, tid]{ processTrapEvent(tid); },
+         "Trap", true, Event::CPU_Tick_Pri);
+ 
++    // Default trap latency: syscallRetryLatency for a retried system call, trapLatency otherwise
+     Cycles latency = std::dynamic_pointer_cast<SyscallRetryFault>(inst_fault) ?
+                      cpu->syscallRetryLatency : trapLatency;
+ 
+-    // hardware transactional memory
++    // HTM-specific handling (unchanged)
+     if (inst_fault != nullptr &&
+         std::dynamic_pointer_cast<GenericHtmFailureFault>(inst_fault)) {
+-        // TODO
+-        // latency = default abort/restore latency
+-        // could also do some kind of exponential back off if desired
++        // TODO: set an HTM abort/restore delay if needed
++    }
++
++    // Page fault: apply page_fault_latency (only when it is set and the default trapLatency is in use)
++    if (latency == trapLatency) {
++        const auto &o3p = static_cast<const BaseO3CPUParams &>(cpu->params());
++        const Cycles pf_lat = o3p.page_fault_latency;
++        if (pf_lat > Cycles(0) && inst_fault) {
++            bool is_page_fault = false;
++
++            // Generic page fault in SE mode
++            if (std::dynamic_pointer_cast<GenericPageTableFault>(inst_fault)) {
++                is_page_fault = true;
++            } else {
++                // Architecture-specific page faults (e.g. x86) are identified by name
++                const char* fname = inst_fault->name();
++                if (fname) {
++                    std::string s(fname);
++                    if (s.find("Page-Fault") != std::string::npos ||
++                        s.find("page table fault") != std::string::npos) {
++                        is_page_fault = true;
++                    }
++                }
++            }
++
++            if (is_page_fault) {
++                latency = pf_lat;
++                cpu->numPageFaultStalls++;
++                cpu->totalPageFaultStallCycles += pf_lat;
++            }
++        }
+     }
+ 
+     cpu->schedule(trap, cpu->clockEdge(latency));
+     trapInFlight[tid] = true;
+     thread[tid]->trapPending = true;
+ }
+-
+ void
+ Commit::generateTCEvent(ThreadID tid)
+ {
+diff --git a/src/cpu/o3/cpu.cc b/src/cpu/o3/cpu.cc
+index 73879eb..30222d7 100644
+--- a/src/cpu/o3/cpu.cc
++++ b/src/cpu/o3/cpu.cc
+@@ -267,6 +267,18 @@ CPU::CPU(const BaseO3CPUParams &params)
+ 
+     DPRINTF(O3CPU, "Creating O3CPU object.\n");
+ 
++    // Register page-fault stall stats
++    numPageFaultStalls
++        .name(csprintf("%s.numPageFaultStalls", name()))
++        .desc("Number of page-fault stalls injected")
++        .flags(statistics::nozero);
++
++    totalPageFaultStallCycles
++        .name(csprintf("%s.totalPageFaultStallCycles", name()))
++        .desc("Total cycles stalled due to injected page-fault latency")
++        .flags(statistics::nozero)
++        .prereq(numPageFaultStalls);
++
+     // Setup any thread state.
+     thread.resize(numThreads);
+ 
+diff --git a/src/cpu/o3/cpu.hh b/src/cpu/o3/cpu.hh
+index cc238e5..90fdf01 100644
+--- a/src/cpu/o3/cpu.hh
++++ b/src/cpu/o3/cpu.hh
+@@ -173,6 +173,10 @@ class CPU : public BaseCPU
+     /** Constructs a CPU with the given parameters. */
+     CPU(const BaseO3CPUParams &params);
+ 
++    // Stats: number of injected page-fault stalls and their total cycles
++    statistics::Scalar numPageFaultStalls;
++    statistics::Scalar totalPageFaultStallCycles;
++
+     ProbePointArg<PacketPtr> *ppInstAccessComplete;
+     ProbePointArg<std::pair<DynInstPtr, PacketPtr> > *ppDataAccessComplete;
+ 
+diff --git a/src/cpu/simple/BaseTimingSimpleCPU.py b/src/cpu/simple/BaseTimingSimpleCPU.py
+index 6b1a1a7..05d7619 100644
+--- a/src/cpu/simple/BaseTimingSimpleCPU.py
++++ b/src/cpu/simple/BaseTimingSimpleCPU.py
+@@ -40,3 +40,7 @@ class BaseTimingSimpleCPU(BaseSimpleCPU):
+     @classmethod
+     def support_take_over(cls):
+         return True
++
++    # Additional stall cycles injected when a page fault occurs
++    page_fault_latency = Param.Cycles(
++        0, "Additional stall cycles to wait after a page fault")
+diff --git a/src/cpu/simple/timing.cc b/src/cpu/simple/timing.cc
+index c6348da..c54d834 100644
+--- a/src/cpu/simple/timing.cc
++++ b/src/cpu/simple/timing.cc
+@@ -40,6 +40,7 @@
+  */
+ 
+ #include "cpu/simple/timing.hh"
++#include <string>
+ 
+ #include "arch/generic/decoder.hh"
+ #include "base/compiler.hh"
+@@ -76,10 +77,29 @@ TimingSimpleCPU::TimingCPUPort::TickEvent::schedule(PacketPtr _pkt, Tick t)
+ TimingSimpleCPU::TimingSimpleCPU(const BaseTimingSimpleCPUParams &p)
+     : BaseSimpleCPU(p), fetchTranslation(this), icachePort(this),
+       dcachePort(this), ifetch_pkt(NULL), dcache_pkt(NULL), previousCycle(0),
++      pageFaultLatency(p.page_fault_latency),
+       fetchEvent([this]{ fetch(); }, name())
+ {
+     _status = Idle;
+ }
++void
++TimingSimpleCPU::regStats()
++{
++    BaseSimpleCPU::regStats();
++
++    using namespace statistics;
++
++    numPageFaultStalls
++        .name(csprintf("%s.numPageFaultStalls", name()))
++        .desc("Number of page-fault stalls injected")
++        .flags(nozero);
++
++    totalPageFaultStallCycles
++        .name(csprintf("%s.totalPageFaultStallCycles", name()))
++        .desc("Total cycles stalled due to injected page-fault latency")
++        .flags(nozero)
++        .prereq(numPageFaultStalls);
++}
+ 
+ 
+ 
+@@ -789,8 +809,33 @@ TimingSimpleCPU::advanceInst(const Fault &fault)
+         if (_status != Idle) {
+             DPRINTF(SimpleCPU, "Scheduling fetch event after the Fault\n");
+ 
+-            Tick stall = std::dynamic_pointer_cast<SyscallRetryFault>(fault) ?
+-                         clockEdge(syscallRetryLatency) : clockEdge();
++            Tick stall = clockEdge();
++            if (std::dynamic_pointer_cast<SyscallRetryFault>(fault)) {
++                stall = clockEdge(syscallRetryLatency);
++            }
++            // Inject extra latency when the fault is a page fault
++            // (generic SE-mode or arch-specific page fault types).
++            if (pageFaultLatency > Cycles(0)) {
++                // Try generic SE-mode page fault first
++                if (std::dynamic_pointer_cast<GenericPageTableFault>(fault)) {
++                    stall = clockEdge(pageFaultLatency);
++                    numPageFaultStalls++;
++                    totalPageFaultStallCycles += pageFaultLatency;
++                } else {
++                    // x86 specific PageFault
++                    // We cannot include arch headers here, but dynamic_pointer_cast
++                    // on an unknown type won't compile. So only rely on the name().
++                    // If the fault name contains "Page-Fault" or equals known strings,
++                    // apply the latency.
++                    const char* fname = fault->name();
++                    if (fname && (std::string(fname).find("Page-Fault") != std::string::npos ||
++                                  std::string(fname).find("page table fault") != std::string::npos)) {
++                        stall = clockEdge(pageFaultLatency);
++                        numPageFaultStalls++;
++                        totalPageFaultStallCycles += pageFaultLatency;
++                    }
++                }
++            }
+             reschedule(fetchEvent, stall, true);
+             _status = Faulting;
+         }
+diff --git a/src/cpu/simple/timing.hh b/src/cpu/simple/timing.hh
+index 86ac7b9..ee12aed 100644
+--- a/src/cpu/simple/timing.hh
++++ b/src/cpu/simple/timing.hh
+@@ -263,6 +263,9 @@ class TimingSimpleCPU : public BaseSimpleCPU
+ 
+     Cycles previousCycle;
+ 
++    // Additional stall cycles injected after a page fault
++    const Cycles pageFaultLatency;
++
+   protected:
+ 
+      /** Return a reference to the data port. */
+@@ -281,6 +284,8 @@ class TimingSimpleCPU : public BaseSimpleCPU
+ 
+     void verifyMemoryMode() const override;
+ 
++    void regStats() override;
++
+     void activateContext(ThreadID thread_num) override;
+     void suspendContext(ThreadID thread_num) override;
+ 
+@@ -373,6 +378,11 @@ class TimingSimpleCPU : public BaseSimpleCPU
+      * @returns true if the CPU is drained, false otherwise.
+      */
+     bool tryCompleteDrain();
++
++  protected:
++    // Stats: number of injected page-fault stalls and their total cycles
++    statistics::Scalar numPageFaultStalls;
++    statistics::Scalar totalPageFaultStallCycles;
+ };
+ 
+ } // namespace gem5
+diff --git a/src/mem/CXLUniversal.py b/src/mem/CXLUniversal.py
+new file mode 100644
+index 0000000..7570637
+--- /dev/null
++++ b/src/mem/CXLUniversal.py
+@@ -0,0 +1,56 @@
++# Copyright (c) 2024
++# All rights reserved.
++#
++# The license below extends only to copyright in the software and shall
++# not be construed as granting a license to any other intellectual
++# property including but not limited to intellectual property relating
++# to a hardware implementation of the functionality of the software
++# licensed hereunder.  You may use the software subject to the license
++# terms below provided that you ensure that this notice is replicated
++# unmodified and in its entirety in all distributions of the software,
++# modified or unmodified, in source code or in binary form.
++#
++# Redistribution and use in source and binary forms, with or without
++# modification, are permitted provided that the following conditions are
++# met: redistributions of source code must retain the above copyright
++# notice, this list of conditions and the following disclaimer;
++# redistributions in binary form must reproduce the above copyright
++# notice, this list of conditions and the following disclaimer in the
++# documentation and/or other materials provided with the distribution;
++# neither the name of the copyright holders nor the names of its
++# contributors may be used to endorse or promote products derived from
++# this software without specific prior written permission.
++#
++# THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
++# "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
++# LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
++# A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
++# OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
++# SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
++# LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
++# DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
++# THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
++# (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
++# OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
++
++from m5.objects.AbstractMemory import *
++from m5.params import *
++
++
++class CXLUniversal(AbstractMemory):
++    type = "CXLUniversal"
++    cxx_header = "mem/cxluniversal.hh"
++    cxx_class = "gem5::memory::CXLUniversal"
++
++    # A single port for now
++    port = ResponsePort(
++        "port for receiving requests fromthe CPU or other requestor"
++    )
++
++    configFile = Param.String(
++        "ext/cxl_u/cxl_u/input/config/config_test_ddr5_open_page_for_gem5.yaml",
++        "The configuration file to use with CXLUniversal",
++    )
++    filePath = Param.String(
++        "ext/cxl_u/cxl_u/result", "Directory to prepend to file names"
++    )
+diff --git a/src/mem/SConscript b/src/mem/SConscript
+index 70a5c43..6429eb4 100644
+--- a/src/mem/SConscript
++++ b/src/mem/SConscript
+@@ -128,6 +128,14 @@ if env['HAVE_DRAMSYS']:
+     SimObject('DRAMSys.py', sim_objects=['DRAMSys'])
+     Source('dramsys_wrapper.cc')
+     Source('dramsys.cc')
++if env['HAVE_CXLUNIVERSAL']:
++    SimObject('CXLUniversal.py', sim_objects=['CXLUniversal'])
++    Source('cxluniversal.cc')
++    DebugFlag('CXLUniversal')
++    # Add include paths for CXL Universal headers
++    env.Append(CPPPATH=[Dir('#ext/cxl_u/cxl_u/src'),
++                       Dir('#ext/cxl_u/cxl_u/src/core'),
++                       Dir('#ext/cxl_u/cxl_u/src/core/header')])
+ 
+ SimObject('MemChecker.py', sim_objects=['MemChecker', 'MemCheckerMonitor'])
+ Source('mem_checker.cc')
+@@ -163,7 +171,6 @@ DebugFlag("DRAMsim3")
+ DebugFlag('HMCController')
+ DebugFlag('SerialLink')
+ DebugFlag('TokenPort')
+-
+ DebugFlag("MemChecker")
+ DebugFlag("MemCheckerMonitor")
+ DebugFlag("QOS")
+diff --git a/src/mem/cxluniversal.cc b/src/mem/cxluniversal.cc
+new file mode 100755
+index 0000000..91481ca
+--- /dev/null
++++ b/src/mem/cxluniversal.cc
+@@ -0,0 +1,298 @@
++#include "mem/cxluniversal.hh"
++
++#include <gem5/cxl_u_wrapper.h>
++
++#include "base/addr_range.hh"
++#include "base/callback.hh"
++#include "base/trace.hh"
++#include "base/types.hh"
++#include "debug/CXLUniversal.hh"
++#include "mem/packet.hh"
++#include "sim/cur_tick.hh"
++#include "sim/sim_exit.hh"
++#include "sim/system.hh"
++
++using std::bind;
++namespace gem5
++{
++namespace memory
++{
++
++CXLUniversal::CXL_U_port::CXL_U_port(const std::string &_name,
++                                       CXLUniversal &_mem)
++    : ResponsePort(_name), mem(_mem)
++{
++}
++
++Tick CXLUniversal::CXL_U_port::recvAtomic(PacketPtr pkt)
++{
++    return mem.recv_atomic(pkt);
++}
++
++void CXLUniversal::CXL_U_port::recvFunctional(PacketPtr pkt)
++{
++    mem.recv_functional(pkt);
++}
++
++bool CXLUniversal::CXL_U_port::recvTimingReq(PacketPtr pkt)
++{
++    return mem.recv_timing_req(pkt);
++}
++
++void CXLUniversal::CXL_U_port::recvRespRetry()
++{
++    mem.recv_resp_retry();
++}
++
++AddrRangeList CXLUniversal::CXL_U_port::getAddrRanges() const
++{
++    AddrRangeList ranges;
++    ranges.push_back(mem.getAddrRange());
++    return ranges;
++}
++
++CXLUniversal::CXLUniversal(const Params &p) :
++    memory::AbstractMemory(p),
++    port(name() + ".port", *this),
++    config_file_path(p.configFile),
++    result_file_path(p.filePath),
++    read_callback(std::bind(&CXLUniversal::read_complete, this,
++                            std::placeholders::_1, std::placeholders::_2)),
++    write_callback(std::bind(&CXLUniversal::write_complete, this,
++                             std::placeholders::_1, std::placeholders::_2)),
++    req_retry_callback(std::bind(&CXLUniversal::recv_retry_for_host_bridge,
++                                 this, std::placeholders::_1,
++                                 std::placeholders::_2)),
++    wrapper(std::make_shared<::CXLUniv::CXLUnivWrapper>(
++        config_file_path, result_file_path, read_callback, write_callback,
++        req_retry_callback)),
++    start_tick(0),
++    resp_stall(false),
++    req_stall(false),
++    send_resp_event([this] { process_send_resp(); }, name()),
++    tick_event([this] { process_tick(); }, name())
++{
++    DPRINTF(CXLUniversal, "CXLUniversal constructor\n");
++    DPRINTF(CXLUniversal, "config_file_path: %s\n", config_file_path.c_str());
++    DPRINTF(CXLUniversal, "result_file_path: %s\n", result_file_path.c_str());
++    registerExitCallback([this]() { wrapper->finish(); });
++}
++
++CXLUniversal::~CXLUniversal()
++{
++    // std::shared_ptr automatically cleans up
++}
++
++void CXLUniversal::init()
++{
++    AbstractMemory::init();
++    wrapper->initialize();
++    if (!port.isConnected()) {
++        fatal("CXLUniversal %s is unconnected!\n", name());
++    } else {
++        port.sendRangeChange();
++    }
++}
++
++void CXLUniversal::startup()
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::startup\n");
++    start_tick = curTick();
++    //schedule(tick_event, clockEdge());
++}
++
++DrainState CXLUniversal::drain()
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::drain\n");
++    // Check if any path has pending operations
++    if (wrapper->is_pending(::CXLUniv::PathType::INPUT) ||
++        wrapper->is_pending(::CXLUniv::PathType::OUTPUT)) {
++        return DrainState::Draining;
++    }
++    return DrainState::Drained;
++}
++
++Port &CXLUniversal::getPort(const std::string &if_name, PortID idx)
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::getPort\n");
++    if (if_name != "port") {
++        return ClockedObject::getPort(if_name, idx);
++    } else {
++        return port;
++    }
++}
++
++Tick CXLUniversal::recv_atomic(PacketPtr pkt)
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::recv_atomic\n");
++    access(pkt);
++    return pkt->cacheResponding() ? 0 : 100000; // 100 ns
++}
++
++void CXLUniversal::recv_functional(PacketPtr pkt)
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::recv_functional\n");
++    pkt->pushLabel(name());
++    functionalAccess(pkt);
++    for (auto i = response_queue.begin(); i != response_queue.end(); ++i)
++        pkt->trySatisfyFunctional(*i);
++    pkt->popLabel();
++}
++
++bool CXLUniversal::recv_timing_req(PacketPtr pkt)
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::recv_timing_req\n");
++    if (pkt->cacheResponding()) {
++        pendingDelete.reset(pkt);
++        return true;
++    }
++    if (req_stall) return false;
++    if (wrapper->is_full(::CXLUniv::PathType::INPUT)) {
++        req_stall = true;
++        return false;
++    }
++    if (pkt->isRead()) {
++        DPRINTF(CXLUniversal, "CXLUniversal::recv_timing_req: Read\n");
++        inflight_read_req++;
++        inflight_read_req_queue[pkt->getAddr()].push(pkt);
++        wrapper->recv_from_gem5(curTick(),
++                                pkt->getAddr() - getAddrRange().start(),
++                                0); // Read
++        if (!tick_event.scheduled()) {
++            schedule(tick_event, clockEdge());
++        }
++        return true;
++    } else if (pkt->isWrite()) {
++        DPRINTF(CXLUniversal, "CXLUniversal::recv_timing_req: Write\n");
++        inflight_write_req++;
++        inflight_write_req_queue[pkt->getAddr()].push(pkt);
++        wrapper->recv_from_gem5(curTick(),
++                                pkt->getAddr() - getAddrRange().start(),
++                                1); // Write
++        // Non-posted: wait for write_complete callback from CXLens
++        if (!tick_event.scheduled()) {
++            schedule(tick_event, clockEdge());
++        }
++        return true;
++    } else {
++        access_and_respond(pkt);
++        return true;
++    }
++}
++
++void CXLUniversal::recv_resp_retry()
++{
++    assert(resp_stall);
++    resp_stall = false;
++    process_send_resp();
++}
++
++void CXLUniversal::access_and_respond(PacketPtr pkt)
++{
++    bool need_resp = pkt->needsResponse();
++    access(pkt);
++    if (need_resp) {
++        assert(pkt->isResponse());
++        Tick time = curTick() + pkt->headerDelay + pkt->payloadDelay;
++        pkt->headerDelay = 0;
++        pkt->payloadDelay = 0;
++        response_queue.push_back(pkt);
++        if (!resp_stall && !send_resp_event.scheduled()) {
++            schedule(send_resp_event, time);
++        }
++    } else {
++        pendingDelete.reset(pkt);
++    }
++}
++
++uint64_t CXLUniversal::get_size() const
++{
++    return wrapper->get_size();
++}
++
++void CXLUniversal::read_complete(uint64_t address, uint64_t when)
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::read_complete\n");
++    uint64_t global_addr = address + getAddrRange().start();
++    auto p = inflight_read_req_queue.find(global_addr);
++    assert(p != inflight_read_req_queue.end());
++    PacketPtr pkt = p->second.front();
++    p->second.pop();
++    if (p->second.empty()) inflight_read_req_queue.erase(p);
++    assert(inflight_read_req != 0);
++    --inflight_read_req;
++    access_and_respond(pkt);
++}
++
++void CXLUniversal::write_complete(uint64_t address, uint64_t when)
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::write_complete\n");
++    uint64_t global_addr = address + getAddrRange().start();
++    auto p = inflight_write_req_queue.find(global_addr);
++    assert(p != inflight_write_req_queue.end());
++    PacketPtr pkt = p->second.front();
++    p->second.pop();
++    if (p->second.empty()) inflight_write_req_queue.erase(p);
++    assert(inflight_write_req != 0);
++    --inflight_write_req;
++    access_and_respond(pkt);
++}
++
++void CXLUniversal::recv_retry_for_host_bridge(uint64_t address, uint64_t when)
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::recv_retry_for_host_bridge\n");
++    if (req_stall && !wrapper->is_full(::CXLUniv::PathType::INPUT)) {
++        req_stall = false;
++        port.sendRetryReq();
++    }
++}
++
++void CXLUniversal::process_send_resp()
++{
++    assert(!resp_stall);
++    assert(!response_queue.empty());
++    bool success = port.sendTimingResp(response_queue.front());
++    if (success) {
++        response_queue.pop_front();
++        if (!response_queue.empty() && !send_resp_event.scheduled()) {
++            schedule(send_resp_event, curTick());
++        if (inflight_read_req == 0 && inflight_write_req == 0 &&
++            !wrapper->is_pending(::CXLUniv::PathType::INPUT) &&
++            !wrapper->is_pending(::CXLUniv::PathType::OUTPUT)) {
++                signalDrainDone();
++            }
++        }
++    } else {
++        resp_stall = true;
++        assert(!send_resp_event.scheduled());
++    }
++}
++
++void CXLUniversal::process_tick()
++{
++    DPRINTF(CXLUniversal, "CXLUniversal::process_tick\n");
++    // Always tick the wrapper (no isTimingMode check needed)
++    if (system()->isTimingMode()) {
++        DPRINTF(CXLUniversal, "CXLUniversal::process_tick: timing mode\n");
++        wrapper->tick(curTick());
++        if (inflight_read_req != 0 || inflight_write_req != 0) {
++            Tick next_tick = wrapper->get_next_tick();
++            if (next_tick == 0) {
++                next_tick = curTick() +
++                    wrapper->get_picosec_per_tick() * sim_clock::as_int::ps;
++            }
++            DPRINTF(CXLUniversal,
++                    "CXLUniversal::process_tick: next_tick=%lu\n", next_tick);
++            if (tick_event.scheduled()) {
++                reschedule(tick_event, next_tick);
++            } else {
++                schedule(tick_event, next_tick);
++            }
++        }
++    } else {
++        DPRINTF(CXLUniversal, "CXLUniversal::process_tick: not timing mode\n");
++    }
++}
++
++} // namespace memory
++} // namespace gem5
+diff --git a/src/mem/cxluniversal.hh b/src/mem/cxluniversal.hh
+new file mode 100644
+index 0000000..b869efe
+--- /dev/null
++++ b/src/mem/cxluniversal.hh
+@@ -0,0 +1,99 @@
++#ifndef CXL_UNIVERSAL_GEM5_H
++#define CXL_UNIVERSAL_GEM5_H
++
++#include <deque>
++#include <functional>
++#include <memory>
++#include <queue>
++#include <string>
++#include <tuple>
++#include <unordered_map>
++
++#include "base/addr_range.hh"
++#include "base/types.hh"
++#include "gem5/cxl_u_wrapper.h"
++#include "mem/abstract_mem.hh"
++#include "mem/packet.hh"
++#include "mem/qport.hh"
++#include "params/CXLUniversal.hh"
++#include "sim/eventq.hh"
++
++namespace gem5
++{
++
++namespace memory
++{
++
++class CXLUniversal : public AbstractMemory
++{
++  private:
++    class CXL_U_port : public ResponsePort
++    {
++      public:
++        CXL_U_port(const std::string &_name, CXLUniversal &_mem);
++
++      private:
++        CXLUniversal &mem;
++
++      protected:
++        Tick recvAtomic(PacketPtr pkt) override;
++        void recvFunctional(PacketPtr pkt) override;
++        bool recvTimingReq(PacketPtr pkt) override;
++        void recvRespRetry() override;
++        AddrRangeList getAddrRanges() const override;
++    };
++    CXL_U_port port;
++
++    std::string config_file_path;
++    std::string result_file_path;
++    std::function<void(uint64_t, uint64_t)> read_callback;
++    std::function<void(uint64_t, uint64_t)> write_callback;
++    std::function<void(uint64_t, uint64_t)> req_retry_callback;
++    std::shared_ptr<::CXLUniv::CXLUnivWrapper> wrapper;
++    Tick start_tick;
++    bool resp_stall;
++    bool req_stall;
++
++    uint64_t inflight_read_req = 0;
++    uint64_t inflight_write_req = 0;
++    std::unordered_map<uint64_t, std::queue<PacketPtr>>
++        inflight_read_req_queue;
++    std::unordered_map<uint64_t, std::queue<PacketPtr>>
++        inflight_write_req_queue;
++    std::deque<PacketPtr> response_queue;
++    std::unique_ptr<Packet> pendingDelete;
++
++    EventFunctionWrapper send_resp_event;
++    void process_send_resp();
++    EventFunctionWrapper tick_event;
++    void process_tick();
++
++  public:
++    typedef CXLUniversalParams Params;
++    CXLUniversal(const Params &p);
++
++    void init() override;
++    void startup() override;
++    DrainState drain() override;
++    Port &getPort(const std::string &if_name,
++                  PortID idx = InvalidPortID) override;
++    virtual ~CXLUniversal();
++    uint64_t get_size() const;
++
++  protected:
++    Tick recv_atomic(PacketPtr pkt);
++    void recv_functional(PacketPtr pkt);
++    bool recv_timing_req(PacketPtr pkt);
++    void recv_resp_retry();
++    void access_and_respond(PacketPtr pkt);
++
++    void read_complete(uint64_t address, uint64_t when);
++    void write_complete(uint64_t address, uint64_t when);
++    void recv_retry_for_host_bridge(uint64_t address, uint64_t when);
++};
++
++} // namespace memory
++
++} // namespace gem5
++
++#endif // CXL_UNIVERSAL_GEM5_H
+diff --git a/src/python/SConscript b/src/python/SConscript
+index 397dc03..a7811be 100644
+--- a/src/python/SConscript
++++ b/src/python/SConscript
+@@ -216,6 +216,7 @@ PySource('gem5.components.memory', 'gem5/components/memory/memory.py')
+ PySource('gem5.components.memory', 'gem5/components/memory/single_channel.py')
+ PySource('gem5.components.memory', 'gem5/components/memory/multi_channel.py')
+ PySource('gem5.components.memory', 'gem5/components/memory/hbm.py')
++PySource('gem5.components.memory', 'gem5/components/memory/cxl_universal.py')
+ PySource('gem5.components.memory.dram_interfaces',
+     'gem5/components/memory/dram_interfaces/__init__.py')
+ PySource('gem5.components.memory.dram_interfaces',
+diff --git a/src/python/gem5/components/boards/abstract_board.py b/src/python/gem5/components/boards/abstract_board.py
+index 7249e31..a499d2e 100644
+--- a/src/python/gem5/components/boards/abstract_board.py
++++ b/src/python/gem5/components/boards/abstract_board.py
+@@ -368,6 +368,10 @@ class AbstractBoard:
+             hierarchy (via ``_connect_things``) as cache hierarchies depend upon
+             knowing the memory system's ranges.
+         """
++        print(
++            f"DEBUG: AbstractBoard._setup_memory_ranges called on instance of: {type(self)}"
++        )
++        print(f"DEBUG: MRO: {type(self).mro()}")
+         raise NotImplementedError
+ 
+     def _connect_things(self) -> None:
+diff --git a/src/python/gem5/components/boards/x86_board.py b/src/python/gem5/components/boards/x86_board.py
+index 557c968..2356faa 100644
+--- a/src/python/gem5/components/boards/x86_board.py
++++ b/src/python/gem5/components/boards/x86_board.py
+@@ -279,11 +279,35 @@ class X86Board(AbstractSystemBoard, KernelDiskWorkload, SEBinaryWorkload):
+             # Mark the rest of physical memory as available
+             X86E820Entry(
+                 addr=0x100000,
+-                size=f"{self.mem_ranges[0].size() - 0x100000:d}B",
++                size=f"{int(self.mem_ranges[0].size()) - 0x100000:d}B",
+                 range_type=1,
+             ),
+         ]
+ 
++        print(f"mem ranges are {self.mem_ranges}")
++        # Check for second data range (split memory scenario)
++        if len(self.mem_ranges) == 3:
++            print(f"second data range")
++            entries.append(
++                X86E820Entry(
++                    addr=0x100000000,
++                    size=f"{int(self.mem_ranges[1].size()):d}B",
++                    range_type=1,
++                )
++            )
++            io_index = 2
++        else:
++            io_index = 1
++        print(f"io index is {io_index}")
++        # Add IO range (Reserved)
++        entries.append(
++            X86E820Entry(
++                addr=0xC0000000,
++                size=f"{int(self.mem_ranges[io_index].size()):d}B",
++                range_type=2,
++            )
++        )
++        print(f"entries are {entries}")
+         # Reserve the last 16KiB of the 32-bit address space for m5ops
+         entries.append(
+             X86E820Entry(addr=0xFFFF0000, size="64KiB", range_type=2)
+@@ -339,16 +363,21 @@ class X86Board(AbstractSystemBoard, KernelDiskWorkload, SEBinaryWorkload):
+         memory = self.get_memory()
+ 
+         if memory.get_size() > toMemorySize("3GiB"):
+-            raise Exception(
+-                "X86Board currently only supports memory sizes up "
+-                "to 3GiB because of the I/O hole."
+-            )
+-        data_range = AddrRange(memory.get_size())
+-        memory.set_memory_range([data_range])
++            print(f"memory size is {memory.get_size()}")
++            data_ranges = [
++                AddrRange(toMemorySize("3GiB")),
++                AddrRange(
++                    toMemorySize("4GiB"),
++                    size=memory.get_size() - toMemorySize("3GiB"),
++                ),
++            ]
++        else:
++            data_ranges = [AddrRange(memory.get_size())]
++        print(f"data ranges are {data_ranges}")
++        memory.set_memory_range(data_ranges)
+ 
+         # Add the address range for the IO
+-        self.mem_ranges = [
+-            data_range,  # All data
++        self.mem_ranges = data_ranges + [
+             AddrRange(0xC0000000, size=0x100000),  # For I/0
+         ]
+ 
+diff --git a/src/python/gem5/components/memory/__init__.py b/src/python/gem5/components/memory/__init__.py
+index 49a8cb8..48ab9a8 100644
+--- a/src/python/gem5/components/memory/__init__.py
++++ b/src/python/gem5/components/memory/__init__.py
+@@ -24,6 +24,7 @@
+ # (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ # OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ 
++from .cxl_universal import CXLUniversalMemory
+ from .hbm import HBM2Stack
+ from .multi_channel import (
+     DualChannelDDR3_1600,
+diff --git a/src/python/gem5/components/memory/cxl_universal.py b/src/python/gem5/components/memory/cxl_universal.py
+new file mode 100644
+index 0000000..cfe0412
+--- /dev/null
++++ b/src/python/gem5/components/memory/cxl_universal.py
+@@ -0,0 +1,158 @@
++# Copyright (c) 2025 The Author
++# All rights reserved.
++#
++# Redistribution and use in source and binary forms, with or without
++# modification, are permitted provided that the following conditions are
++# met: redistributions of source code must retain the above copyright
++# notice, this list of conditions and the following disclaimer;
++# redistributions in binary form must reproduce the above copyright
++# notice, this list of conditions and the following disclaimer in the
++# documentation and/or other materials provided with the distribution;
++# neither the name of the copyright holders nor the names of its
++# contributors may be used to endorse or promote products derived from
++# this software without specific prior written permission.
++#
++# THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
++# "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
++# LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
++# A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
++# OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
++# SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
++# LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
++# DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
++# THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
++# (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
++# OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
++
++"""CXL Universal memory system for gem5"""
++
++from typing import (
++    List,
++    Sequence,
++    Tuple,
++)
++
++from m5.objects import (
++    AddrRange,
++    CXLUniversal,
++    MemCtrl,
++    MemInterface,
++    Port,
++)
++from m5.util.convert import toMemorySize
++
++from ...utils.override import overrides
++from ..boards.abstract_board import AbstractBoard
++from .abstract_memory_system import AbstractMemorySystem
++
++
++class CXLUniversalMemory(AbstractMemorySystem):
++    """
++    A CXL Universal memory system for gem5.
++
++    This class wraps the CXLUniversal C++ memory controller and provides
++    the necessary interface for gem5's memory system framework.
++    """
++
++    def __init__(
++        self,
++        config_file: str,
++        result_file: str,
++        size: str,
++        range_start: int = 0,
++    ) -> None:
++        """
++        Initialize the CXL Universal memory system.
++
++        :param config_file: Path to CXL Universal configuration file
++        :param result_file: Path to result output file
++        :param size: Memory size (e.g., "4GB")
++        :param range_start: Starting address for memory range
++        """
++        super().__init__()
++
++        self._config_file = config_file
++        self._result_file = result_file
++        self._size = toMemorySize(size)
++        self._range_start = range_start
++
++        # Initially create a single controller for the whole range
++        # This will be overwritten if set_memory_range is called with multiple ranges
++        self._cxl_universals = [
++            CXLUniversal(
++                configFile=config_file,
++                filePath=result_file,
++                range=AddrRange(
++                    range_start, range_start + toMemorySize(size) - 1
++                ),
++            )
++        ]
++
++    @overrides(AbstractMemorySystem)
++    def incorporate_memory(self, board: AbstractBoard) -> None:
++        """Incorporate this memory system into the board."""
++        # No special incorporation needed for CXL Universal
++        pass
++
++    @overrides(AbstractMemorySystem)
++    def get_mem_ports(self) -> Sequence[Tuple[AddrRange, Port]]:
++        """Get the memory ports for this memory system."""
++        return [(ctrl.range, ctrl.port) for ctrl in self._cxl_universals]
++
++    @overrides(AbstractMemorySystem)
++    def get_memory_controllers(self) -> List[MemCtrl]:
++        """Get all memory controllers in this memory system."""
++        return self._cxl_universals
++
++    @overrides(AbstractMemorySystem)
++    def get_mem_interfaces(self) -> List[MemInterface]:
++        """Get all memory interfaces in this memory system."""
++        # CXLUniversal doesn't use traditional MemInterface objects
++        return []
++
++    @overrides(AbstractMemorySystem)
++    def get_size(self) -> int:
++        """Returns the total size of the memory system."""
++        return self._size
++
++    @overrides(AbstractMemorySystem)
++    def set_memory_range(self, ranges: List[AddrRange]) -> None:
++        """Set the memory range for this memory system."""
++
++        print(f"range num is len {len(ranges)}")
++
++        total_size = sum(r.size() for r in ranges)
++        if total_size != self._size:
++            raise Exception(
++                f"CXL Universal memory controller requires ranges "
++                f"which match the memory's size.\n"
++                f"Total range size: {total_size}\n"
++                f"Memory size: {self._size}"
++            )
++        print(f"setting memory range for {len(ranges)} controllers")
++
++        import os
++
++        self._cxl_universals = []
++        for i, r in enumerate(ranges):
++            # Use index suffix for file path if multiple ranges to avoid overwriting
++            if len(ranges) > 1:
++                file_path = f"{self._result_file}_{i}"
++                # The C++ wrapper appends /result.log to this path, so it must be a directory.
++                # We need to ensure this directory exists.
++                os.makedirs(file_path, exist_ok=True)
++            else:
++                file_path = self._result_file
++
++            ctrl = CXLUniversal(
++                configFile=self._config_file, filePath=file_path, range=r
++            )
++            self._cxl_universals.append(ctrl)
++
++            # Register as a child SimObject to ensure it's properly instantiated in C++
++            setattr(self, f"controller{i}", ctrl)
++
++    @overrides(AbstractMemorySystem)
++    def get_uninterleaved_range(self) -> List[AddrRange]:
++        """Get the uninterleaved memory range."""
++        return [ctrl.range for ctrl in self._cxl_universals]

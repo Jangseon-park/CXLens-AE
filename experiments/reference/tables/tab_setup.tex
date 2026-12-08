@@ -1,0 +1,28 @@
+\providecommand{\setupsep}{\arrayrulecolor{gray!50}\hline\arrayrulecolor{black}}
+\begin{table}[tbp]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \setlength{\arrayrulewidth}{0.4pt}
+  \renewcommand{\arraystretch}{1.05}
+  \caption{\rev{Simulation and application setup.}}
+  \label{tab:setup}
+  \color{blue}\arrayrulecolor{black}% new table: text blue, rules black
+  \begin{tabular}{|>{\raggedright\arraybackslash}p{0.21\columnwidth}|>{\raggedright\arraybackslash}p{0.70\columnwidth}|}
+    \hline
+    \rowcolor{gray!15}\multicolumn{2}{|l|}{\textbf{Platforms}} \\
+    \hline
+    Simulator host & AMD EPYC 9124 for all wall-clock times \\ \setupsep
+    Host model     & L1 32\,KB, L2 1\,MB, LLC 16\,MB \\ \setupsep
+    CXL link       & PCIe~5.0~$\times$8 to the CXL-A and CXL-B models \\ \setupsep
+    Real HWs       & \titan{} (Xeon Gold 6530) with CXL-A and CXL-B \\
+    \hline
+    \rowcolor{gray!15}\multicolumn{2}{|l|}{\textbf{Applications}} \\
+    \hline
+    Milvus         & dbpedia-openai-1M-768: 500K vectors, 100 queries \\ \setupsep
+    \quad HNSW     & $M{=}16$, $ef{=}128$ \\ \setupsep
+    \quad IVF-FLAT & $nlist{=}256$, $nprobe{=}16$ \\ \setupsep
+    llama.cpp      & OLMoE-1B-7B, Phi-3-mini; 4-bit quantization, decode only, context 512 \\
+    \hline
+  \end{tabular}
+\end{table}
